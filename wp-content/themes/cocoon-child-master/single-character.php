@@ -390,19 +390,19 @@ if (!empty($waza_data)) {
                     // カテゴリごとに場所を変えてオブジェクトを取得
                     switch ($category) {
                         case 'attribute':
-                            $raw_targets = $field_itme['battle_field_attr'];
+                            $raw_targets = $field_item['battle_field_attr'];
                             $suffix = '属性';
                             break;
                         case 'species':
-                            $raw_targets = $field_itme['battle_field_species'];
+                            $raw_targets = $field_item['battle_field_species'];
                             $suffix = '種族';
                             break;
                         case 'affiliation':
-                            $raw_targets = $field_itme['battle_field_affiliation'];
+                            $raw_targets = $field_item['battle_field_affiliation'];
                             $suffix = '';
                             break;
                         case 'moji':
-                            $raw_targets = $field_itme['battle_field_moji'];
+                            $raw_targets = $field_item['battle_field_moji'];
                             $suffix = '';
                             break;
                     }
