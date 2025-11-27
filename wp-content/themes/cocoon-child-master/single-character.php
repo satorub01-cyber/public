@@ -265,7 +265,7 @@ if (!empty($waza_data)) {
             $suffix = ($detail_type === 'group') ? 'group' : $detail_type;
             $target_field_name = 'target_detail_' . $suffix;
 
-            $joined_names = get_term_string($item[$target_field_name]);
+            $joined_names = get_terms_string($item[$target_field_name]);
             // 文言の組み立て
             switch ($joined_names) {
                 case 'attr':
@@ -608,7 +608,7 @@ echo '</div>'; // 箱を閉じる
                 $suffix = ($detail_type === 'group') ? 'group' : $detail_type;
                 $target_field_name = 'target_detail_' . $suffix;
 
-                $joined_names = get_term_string($item[$target_field_name]);
+                $joined_names = get_terms_string($item[$target_field_name]);
 
                 // 文言の組み立て
                 switch ($detail_type) {
