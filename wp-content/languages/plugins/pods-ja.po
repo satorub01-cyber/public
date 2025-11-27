@@ -1,0 +1,4184 @@
+# Translation of Plugins - Pods &#8211; Custom Content Types and Fields - Stable (latest release) in Japanese
+# This file is distributed under the same license as the Plugins - Pods &#8211; Custom Content Types and Fields - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-01-29 13:49:47+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ja_JP\n"
+"Project-Id-Version: Plugins - Pods &#8211; Custom Content Types and Fields - Stable (latest release)\n"
+
+#: ui/admin/callouts/friends_2024_docs.php:111 ui/admin/help.php:73
+#: ui/admin/help.php:111 ui/admin/help.php:140 ui/admin/help.php:169
+#: ui/admin/help.php:198 ui/admin/help.php:222 ui/admin/help.php:255
+#: ui/admin/help.php:284 ui/admin/help.php:319 ui/admin/help.php:338
+#: ui/admin/help.php:357 ui/admin/help.php:376 ui/admin/help.php:395
+msgid "Learn More"
+msgstr "詳細を読む"
+
+#: classes/fields/pick.php:249
+msgid "Display Format"
+msgstr "表示形式"
+
+#: classes/fields/file.php:876
+msgid "Full Size"
+msgstr "フルサイズ"
+
+#: components/Roles/ui/edit.php:141
+msgid "Add Another Custom Capability"
+msgstr "さらにカスタム権限を追加する"
+
+#: src/Pods/Admin/Config/Pod.php:1304
+msgid "Hierarchical taxonomies will have a list with checkboxes to select an existing category in the taxonomy admin box on the post edit page (like default post categories). Non-hierarchical taxonomies will just have an empty text field to type-in taxonomy terms to associate with the post (like default post tags)."
+msgstr "階層的タクソノミーには、既存のカテゴリーを選択するためのチェックボックス付きのリストが投稿編集ページのタグボックス内に用意されます (デフォルトの投稿カテゴリーと同様) 。階層を持たないタクソノミーには、単にその投稿に関連するタクソノミーを入力するための空のテキスト領域が用意されます (デフォルトの投稿タグと同様) 。"
+
+#: classes/widgets/PodsWidgetSingle.php:15
+msgid "Display a Single Pod Item"
+msgstr "単一の Pod 項目を表示"
+
+#: classes/fields/currency.php:92
+msgid "After with space (ex. 100 $)"
+msgstr "スペース付きで数字の後ろ (例: 100 $)"
+
+#: classes/fields/currency.php:91
+msgid "Before with space (ex. $ 100)"
+msgstr "スペース付きで数字の前 (例: $ 100)"
+
+#: classes/cli/Pods_CLI_Command.php:381
+msgid "No pod item export data found."
+msgstr "Pod 項目の書き出しデータがありません。"
+
+#: classes/cli/Pods_CLI_Command.php:378
+msgid "Pod items not exported."
+msgstr "Pod 項目は書き出されませんでした。"
+
+#: classes/cli/Pods_CLI_Command.php:376
+msgid "Pod items exported: %s"
+msgstr "書き出された Pod 項目: %s"
+
+#: classes/cli/Pods_CLI_Command.php:364
+msgid "Error exporting pod items: %s"
+msgstr "Pod 項目の書き出し中にエラー: %s"
+
+#: classes/cli/Pods_CLI_Command.php:293
+msgid "No export data found."
+msgstr "書き出すデータがありません。"
+
+#: classes/cli/Pods_CLI_Command.php:290
+msgid "Pod item not exported."
+msgstr "Pod 項目は書き出されませんでした。"
+
+#: classes/cli/Pods_CLI_Command.php:288
+msgid "Pod item exported: %s"
+msgstr "書き出された Pod 項目: %s"
+
+#: classes/cli/Pods_CLI_Command.php:276
+msgid "Error exporting pod item: %s"
+msgstr "Pod 項目の書き出し中にエラー: %s"
+
+#: classes/cli/Pods_CLI_Command.php:211
+msgid "Pod item not deleted."
+msgstr "Pod 項目は削除されませんでした。"
+
+#: classes/cli/Pods_CLI_Command.php:115
+msgid "Pod item not saved."
+msgstr "Pod 項目はセーブされませんでした。"
+
+#: classes/cli/Pods_CLI_Command.php:51
+msgid "Pod item not added."
+msgstr "Pod 項目は追加されませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:500
+msgid "Pods Package not imported."
+msgstr "Pods パッケージはインポートされませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:498
+msgid "Pods Package imported."
+msgstr "Pods パッケージをインポートしました。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:483
+msgid "Invalid file format, the file must use the .json extension: %s"
+msgstr "ファイルフォーマットが無効です。ファイルは拡張子 .json を使用する必要があります: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:437
+#: classes/cli/PodsAPI_CLI_Command.php:489
+#: src/Pods/CLI/Commands/Playbook.php:213
+msgid "No Pods Package data found."
+msgstr "Pods パッケージのデータが見つかりません。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:434
+msgid "Pods Package not exported."
+msgstr "Pods パッケージは書き出されませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:432
+msgid "Pods Package exported: %s"
+msgstr "書き出された Pods パッケージ: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:417
+#: classes/cli/PodsAPI_CLI_Command.php:494
+msgid "Error exporting Pods Package: %s"
+msgstr "Pods パッケージ書き出し中にエラー: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:50
+#: classes/cli/PodsAPI_CLI_Command.php:161 classes/cli/Pods_CLI_Command.php:49
+#: classes/cli/Pods_CLI_Command.php:163
+msgid "New ID: %s"
+msgstr "新しい ID: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:52
+msgid "Pod not added."
+msgstr "Pod は追加されませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:94
+#: classes/cli/PodsAPI_CLI_Command.php:151
+#: classes/cli/PodsAPI_CLI_Command.php:195
+#: classes/cli/PodsAPI_CLI_Command.php:249 classes/cli/Pods_CLI_Command.php:35
+#: classes/cli/Pods_CLI_Command.php:95 classes/cli/Pods_CLI_Command.php:146
+#: classes/cli/Pods_CLI_Command.php:193 classes/cli/Pods_CLI_Command.php:259
+#: classes/cli/Pods_CLI_Command.php:336
+msgid "Pod \"%s\" does not exist."
+msgstr "Pod \"%s\" は存在しません。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:104 classes/cli/Pods_CLI_Command.php:113
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:106
+msgid "Pod not saved."
+msgstr "Pod はセーブされませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:163
+msgid "Pod not duplicated."
+msgstr "Pod は複製されませんでした。"
+
+#: classes/cli/Pods_CLI_Command.php:165
+msgid "Pod item not duplicated."
+msgstr "Pod 項目は複製されませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:334
+msgid "Component %s is not active."
+msgstr "コンポーネント %s はアクティブではありません。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:260
+msgid "Pod not deleted."
+msgstr "Pod は削除されませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:254
+msgid "Error deleting pod: %s"
+msgstr "Pod の削除中にエラー: %s"
+
+#: classes/cli/PodsAPI_CLI_Command.php:206
+msgid "Pod content not reset."
+msgstr "Pod の内容はリセットされませんでした。"
+
+#: classes/cli/PodsAPI_CLI_Command.php:45
+#: classes/cli/PodsAPI_CLI_Command.php:99
+msgid "Error saving pod: %s"
+msgstr "Pod のセーブ中にエラー: %s"
+
+#: classes/cli/Pods_CLI_Command.php:99 classes/cli/Pods_CLI_Command.php:150
+#: classes/cli/Pods_CLI_Command.php:197 classes/cli/Pods_CLI_Command.php:263
+msgid "Pod \"%1$s\" item \"%2$s\" does not exist."
+msgstr "Pod \"%1$s\" の項目 \"%2$s\" は存在しません。"
+
+#: src/Pods/Integrations/WPML.php:272
+msgid "WPML"
+msgstr "WPML"
+
+#: ui/fields/oembed.php:29
+msgid "Preview"
+msgstr "プレビュー"
+
+#: classes/PodsAdmin.php:533 classes/PodsAdmin.php:1823
+msgid "Edit Pod"
+msgstr "Pod を編集する"
+
+#: ui/forms/type/post.php:134
+msgid "You are about to permanently delete this item. Choose CANCEL to stop, OK to delete."
+msgstr "この項目を完全に削除しようとしています。キャンセルを選ぶと中止、OKを選ぶと削除します。"
+
+#: classes/fields/time.php:86
+msgid "Time format for input"
+msgstr "入力用の時刻フォーマット"
+
+#: classes/fields/time.php:76
+msgid "Time format for display"
+msgstr "表示用の時刻フォーマット"
+
+#: classes/fields/website.php:53
+msgid "No format"
+msgstr "フォーマットなし"
+
+#: components/I18n/I18n.php:239
+msgid "Hide translations"
+msgstr "翻訳を非表示"
+
+#: components/I18n/I18n.php:238
+msgid "Show translations"
+msgstr "翻訳を表示"
+
+#: components/I18n/I18n.php:237
+msgid "Toggle translations"
+msgstr "翻訳表示を切り替え"
+
+#: components/I18n/I18n.php:236
+msgid "Add translation"
+msgstr "翻訳を追加"
+
+#: classes/fields/pick.php:1399
+msgid "%s: Edit"
+msgstr "%s: 編集"
+
+#: classes/fields/pick.php:1398
+msgid "%s: Add New"
+msgstr "%s: 新規追加"
+
+#: classes/fields/file.php:967
+msgid "This method has been deprecated and will be removed from Pods 3.0"
+msgstr "このメソッドは非推奨です。 Pods 3.0 で削除予定です。"
+
+#: classes/fields/file.php:442
+msgid "You do not have access to upload / browse files. Contact your website admin to resolve."
+msgstr "ファイルのアップロードやブラウズを行う権限がありません。サイトの管理者に解決方法をお問い合わせください。"
+
+#: classes/fields/file.php:241
+msgid "Tiles"
+msgstr "タイル"
+
+#: classes/fields/link.php:36
+msgid "Link"
+msgstr "リンク"
+
+#: classes/fields/link.php:50
+msgid "No URL format restrictions"
+msgstr "URL フォーマット制限なし"
+
+#: components/I18n/I18n.php:696
+msgid "Active"
+msgstr "有効"
+
+#: components/I18n/I18n.php:692 components/I18n/I18n.php:703
+msgid "Language"
+msgstr "言語"
+
+#: ui/fields/link.php:73
+msgid "Or link to existing content"
+msgstr "または既存のコンテンツにリンク"
+
+#: classes/fields/file.php:240
+msgid "Rows"
+msgstr "行"
+
+#: components/I18n/I18n.php:240
+msgid "Select"
+msgstr "選択"
+
+#: classes/fields/oembed.php:58
+msgid "oEmbed"
+msgstr "oEmbed"
+
+#: classes/fields/pick.php:3993
+msgid "Alberta"
+msgstr "アルバータ"
+
+#: classes/fields/pick.php:3994
+msgid "British Columbia"
+msgstr "ブリティッシュコロンビア"
+
+#: classes/fields/pick.php:3995
+msgid "Manitoba"
+msgstr "マニトバ"
+
+#: classes/fields/pick.php:3996
+msgid "New Brunswick"
+msgstr "ニューブランズウィック"
+
+#: classes/fields/pick.php:3997
+msgid "Newfoundland and Labrador"
+msgstr "ニューファンドランド・ラブラドール"
+
+#: classes/fields/pick.php:3998
+msgid "Northwest Territories"
+msgstr "ノースウェスト準州"
+
+#: classes/fields/pick.php:3999
+msgid "Nova Scotia"
+msgstr "ノバスコシア"
+
+#: classes/fields/pick.php:4000
+msgid "Nunavut"
+msgstr "ヌナブト"
+
+#: classes/fields/pick.php:4001
+msgid "Ontario"
+msgstr "オンタリオ"
+
+#: ui/fields/link.php:66
+msgid "Open link in a new tab"
+msgstr "リンクを新しいタブで開く"
+
+#: classes/fields/pick.php:4002
+msgid "Prince Edward Island"
+msgstr "プリンスエドワードアイランド"
+
+#: classes/fields/pick.php:4003
+msgid "Quebec"
+msgstr "ケベック"
+
+#: classes/fields/pick.php:4004
+msgid "Saskatchewan"
+msgstr "サスカチュワン"
+
+#: classes/fields/pick.php:4005
+msgid "Yukon"
+msgstr "ユーコン"
+
+#: classes/fields/date.php:85 classes/fields/date.php:120
+msgid "jQuery UI datepicker documentation"
+msgstr "jQuery UI datepicker のドキュメント"
+
+#: classes/fields/date.php:75 classes/fields/time.php:82
+msgid "PHP date documentation"
+msgstr "PHP の date のドキュメント"
+
+#: classes/fields/date.php:60 classes/fields/datetime.php:69
+#: classes/fields/datetime.php:126 classes/fields/time.php:66
+msgid "WordPress default"
+msgstr "WordPress のデフォルト"
+
+#: classes/fields/date.php:79
+msgid "Date format for input"
+msgstr "入力用の日付フォーマット"
+
+#: classes/fields/date.php:69
+msgid "Date format for display"
+msgstr "表示用の日付フォーマット"
+
+#: classes/fields/date.php:61 classes/fields/datetime.php:70
+msgid "Predefined format"
+msgstr "定義済みのフォーマット"
+
+#: classes/fields/date.php:58 classes/fields/datetime.php:67
+#: classes/fields/datetime.php:124 classes/fields/time.php:64
+msgid "Custom will allow you to enter your own using PHP Date/Time Strings."
+msgstr "カスタムでは PHP の日付・時間文字列を使って独自のフォーマットにすることができます。"
+
+#: classes/fields/date.php:62 classes/fields/datetime.php:71
+#: classes/fields/time.php:69
+msgid "Custom format"
+msgstr "カスタムフォーマット"
+
+#: classes/fields/date.php:58 classes/fields/datetime.php:67
+msgid "Predefined Format will allow you to select from a list of commonly used date formats."
+msgstr "定義済みのフォーマットでは、よく使われる日付形式をリストで選択できます。"
+
+#: classes/fields/date.php:58 classes/fields/datetime.php:67
+msgid "WordPress Default is the format used in Settings, General under \"Date Format\"."
+msgstr "WordPress のデフォルトでは、「設定」「一般設定」より「日付のフォーマット」で指定した形式を使います。"
+
+#: classes/fields/date.php:54 classes/fields/datetime.php:63
+msgid "Date Format Type"
+msgstr "日付のフォーマットタイプ"
+
+#: classes/PodsAdmin.php:3609
+msgid "Version %s"
+msgstr "バージョン %s"
+
+#: classes/PodsAdmin.php:3705
+msgid "Component"
+msgstr "コンポーネント"
+
+#: src/Pods/Admin/Config/Pod.php:451
+msgid "Use as featured Image"
+msgstr "アイキャッチ画像として使用する"
+
+#: src/Pods/Admin/Config/Pod.php:443
+msgid "Remove featured Image"
+msgstr "アイキャッチ画像を削除する"
+
+#: src/Pods/Admin/Config/Pod.php:435
+msgid "Set featured Image"
+msgstr "アイキャッチ画像を設定する"
+
+#: classes/fields/time.php:92
+msgid "jQuery UI timepicker documentation"
+msgstr "jQuery UI タイムピッカーのドキュメント"
+
+#: classes/PodsI18n.php:149
+msgid "Add"
+msgstr "追加"
+
+#: classes/PodsI18n.php:163
+msgid "Remove"
+msgstr "削除"
+
+#: classes/PodsI18n.php:206
+msgid "Icon"
+msgstr "アイコン"
+
+#. Translators: %s stands for a number.
+#: classes/PodsI18n.php:195
+msgid "%s item"
+msgstr "%s個の項目"
+
+#: classes/PodsI18n.php:159 ui/js/jquery.pods.js:1931
+msgid "Copy"
+msgstr "コピー"
+
+#: classes/PodsI18n.php:165
+msgid "Deselect"
+msgstr "選択を解除"
+
+#: classes/PodsI18n.php:167 ui/admin/help-addons-row.php:14
+#: ui/admin/help.php:69 ui/admin/help.php:107 ui/admin/help.php:136
+#: ui/admin/help.php:165 ui/admin/help.php:194 ui/admin/help.php:218
+#: ui/admin/help.php:251 ui/admin/help.php:280 ui/admin/help.php:315
+#: ui/admin/help.php:334 ui/admin/help.php:353 ui/admin/help.php:372
+#: ui/admin/help.php:391
+msgid "Download"
+msgstr "ダウンロード"
+
+#: classes/PodsInit.php:2073
+msgid "No %s found."
+msgstr "%s が見つかりませんでした。"
+
+#: classes/fields/currency.php:468
+msgid "Polish Złoty"
+msgstr "ポーランド・ズウォティ"
+
+#: classes/fields/currency.php:462
+msgid "Philippine Peso"
+msgstr "フィリピン・ペソ"
+
+#: classes/fields/currency.php:438
+msgid "Mexican Peso"
+msgstr "メキシコ・ペソ"
+
+#: classes/fields/currency.php:414
+msgid "Israeli New Sheqel"
+msgstr "イスラエル・新シェケル"
+
+#: classes/fields/currency.php:396
+msgid "Hungarian Forint"
+msgstr "ハンガリー・フォリント"
+
+#: classes/fields/currency.php:390
+msgid "Hong Kong Dollar"
+msgstr "香港ドル"
+
+#: classes/fields/currency.php:372
+msgid "Czech Koruna"
+msgstr "チェココルナ"
+
+#: classes/fields/currency.php:342
+msgid "Brazilian Real"
+msgstr "ブラジル・レアル"
+
+#: classes/fields/currency.php:504
+msgid "Taiwan New Dollar"
+msgstr "ニュー台湾ドル"
+
+#: classes/fields/number.php:80
+msgid "Remove trailing decimals (0)"
+msgstr "末尾の小数(0)を削除する"
+
+#: classes/PodsAPI.php:6923
+msgid "Settings do not support duplication."
+msgstr "設定では重複をサポートしません。"
+
+#: components/Templates/includes/functions-pod_reference.php:21
+msgid "No reference Pod selected"
+msgstr "参照するPodが選択されていません"
+
+#: classes/PodsUI.php:4714
+msgid "%s per page"
+msgstr "%s / ページ"
+
+#: classes/PodsUI.php:4273 classes/PodsUI.php:4289 classes/PodsUI.php:4323
+msgid "Show more details"
+msgstr "詳細を追加表示"
+
+#: classes/fields/password.php:34
+msgid "Password"
+msgstr "パスワード"
+
+#: classes/fields/file.php:316
+msgid "Gallery Image Size"
+msgstr "ギャラリー画像のサイズ"
+
+#: classes/fields/file.php:285
+msgid "Media File"
+msgstr "メディアファイル"
+
+#: classes/fields/text.php:34
+msgid "Plain Text"
+msgstr "プレーンテキスト"
+
+#: classes/fields/file.php:286
+msgid "None"
+msgstr "なし"
+
+#: classes/fields/date.php:43 classes/fields/datetime.php:52
+#: classes/fields/datetime.php:53 classes/fields/time.php:49
+msgid "Date / Time"
+msgstr "日時"
+
+#: classes/fields/avatar.php:40
+msgid "Avatar"
+msgstr "アバター"
+
+#: classes/fields/currency.php:42
+msgid "Currency"
+msgstr "通貨"
+
+#: classes/fields/currency.php:384
+msgid "Euro"
+msgstr "ユーロ"
+
+#: classes/fields/currency.php:420
+msgid "Japanese Yen"
+msgstr "日本円"
+
+#: classes/fields/boolean.php:30
+msgid "Yes / No"
+msgstr "はい / いいえ"
+
+#: classes/fields/color.php:28
+msgid "Color Picker"
+msgstr "カラーピッカー"
+
+#: classes/fields/currency.php:510
+msgid "Thai Baht"
+msgstr "タイ・バーツ"
+
+#: classes/fields/currency.php:498
+msgid "Swiss Franc"
+msgstr "スイス・フラン"
+
+#: classes/fields/currency.php:456
+msgid "Norwegian Krone"
+msgstr "ノルウェー・クローネ"
+
+#: classes/fields/currency.php:378
+msgid "Danish Krone"
+msgstr "デンマーク・クローネ"
+
+#: classes/fields/currency.php:516
+msgid "Turkish Lira"
+msgstr "トルコ・リラ"
+
+#: classes/fields/currency.php:492
+msgid "South African Rand"
+msgstr "南アフリカ・ランド"
+
+#: classes/fields/currency.php:486
+msgid "Singapore Dollar"
+msgstr "シンガポール・ドル"
+
+#: classes/fields/currency.php:426
+msgid "Korean Won"
+msgstr "韓国ウォン"
+
+#: classes/fields/currency.php:432
+msgid "Malaysian Ringgit"
+msgstr "マレーシア・リンギット"
+
+#: classes/fields/email.php:34
+msgid "E-mail"
+msgstr "メールアドレス"
+
+#: classes/fields/currency.php:522
+msgid "US Dollar"
+msgstr "米国ドル"
+
+#: classes/fields/pick.php:97
+msgid "Relationship"
+msgstr "関係"
+
+#: classes/fields/currency.php:480
+msgid "Swedish Krona"
+msgstr "スウェーデン・クローナ"
+
+#: classes/fields/currency.php:354
+msgid "Canadian Dollar"
+msgstr "カナダドル"
+
+#: classes/fields/currency.php:534
+msgid "Vietnamese Dong"
+msgstr "ベトナム・ドン"
+
+#: classes/fields/currency.php:474
+msgid "Russian Ruble"
+msgstr "ロシア・ルーブル"
+
+#: classes/fields/currency.php:450
+msgid "New Zealand Dollar"
+msgstr "ニュージーランドドル"
+
+#: classes/fields/currency.php:402
+msgid "Indian Rupee"
+msgstr "インド・ルピー"
+
+#: classes/fields/currency.php:348
+msgid "British Pound"
+msgstr "英ポンド"
+
+#: classes/fields/currency.php:336
+msgid "Australian Dollar"
+msgstr "豪ドル"
+
+#: classes/fields/wysiwyg.php:34
+msgid "WYSIWYG (Visual Editor)"
+msgstr "WYSIWYG (ビジュアルエディター)"
+
+#: classes/fields/file.php:43
+msgid "File / Image / Video"
+msgstr "ファイル / 画像 / 動画"
+
+#: classes/fields/slug.php:36
+msgid "Permalink (url-friendly)"
+msgstr "パーマリンク (URLフレンドリー)"
+
+#: classes/fields/number.php:34
+msgid "Plain Number"
+msgstr "整数"
+
+#: classes/fields/file.php:292
+msgid "Gallery Image Columns"
+msgstr "ギャラリー画像のカラム"
+
+#: classes/fields/file.php:279
+msgid "Gallery Image Links"
+msgstr "ギャラリー画像のリンク"
+
+#: classes/fields/code.php:36
+msgid "Code (Syntax Highlighting)"
+msgstr "コード (シンタックスハイライト)"
+
+#: classes/fields/paragraph.php:38
+msgid "Plain Paragraph Text"
+msgstr "プレーンテキスト段落"
+
+#: classes/fields/file.php:267
+msgid "Output as a WP Gallery"
+msgstr "WP のギャラリーとして出力する"
+
+#: classes/fields/date.php:44
+msgid "Date"
+msgstr "日付"
+
+#: src/Pods/Admin/Config/Pod.php:678
+msgid "Whether to show the post type in the admin menu."
+msgstr "管理メニューで投稿タイプを表示するか。"
+
+#: src/Pods/Admin/Config/Pod.php:1117
+msgid "Whether to show the taxonomy in the admin menu."
+msgstr "管理メニューでタクソノミーを表示するか。"
+
+#: src/Pods/Admin/Config/Pod.php:671
+msgid "Whether to generate a default UI for managing this post type in the admin."
+msgstr "管理メニューでこの投稿タイプデフォルト UI を生成するか。"
+
+#: classes/fields/phone.php:34
+msgid "Phone"
+msgstr "電話"
+
+#: classes/fields/file.php:284
+msgid "Attachment Page"
+msgstr "添付ファイルのページ"
+
+#: classes/fields/website.php:33
+msgid "Website"
+msgstr "サイト"
+
+#: classes/fields/time.php:50
+msgid "Time"
+msgstr "時間"
+
+#: src/Pods/Admin/Config/Pod.php:1109
+msgid "Whether to generate a default UI for managing this taxonomy."
+msgstr "このタクソノミーを管理するデフォルト UI を生成するかどうか。"
+
+#: classes/PodsMeta.php:1334
+msgid "There are no fields to display"
+msgstr "表示するフィールドがありません"
+
+#: classes/PodsInit.php:2074 src/Pods/Admin/Config/Pod.php:554
+msgid "No %s"
+msgstr "%s なし"
+
+#: classes/PodsInit.php:2051 classes/PodsInit.php:2076
+#: src/Pods/Admin/Config/Pod.php:477
+msgid "%s list"
+msgstr "%s リスト"
+
+#: classes/PodsInit.php:2048 src/Pods/Admin/Config/Pod.php:418
+msgid "Uploaded to this %s"
+msgstr "この %s にアップロードされました"
+
+#: classes/PodsInit.php:2047 src/Pods/Admin/Config/Pod.php:409
+msgid "Insert into %s"
+msgstr "%s に挿入"
+
+#: classes/PodsInit.php:2045 src/Pods/Admin/Config/Pod.php:391
+msgid "%s Archives"
+msgstr "%s アーカイブ"
+
+#: classes/PodsInit.php:2044
+msgid "Use as featured image"
+msgstr "アイキャッチ画像として使用"
+
+#: classes/PodsInit.php:2042
+msgid "Set featured image"
+msgstr "アイキャッチ画像を設定"
+
+#: classes/PodsInit.php:2043
+msgid "Remove featured image"
+msgstr "アイキャッチ画像を削除"
+
+#: classes/PodsAdmin.php:4574
+msgid "Depth"
+msgstr "深さ"
+
+#: classes/PodsAdmin.php:4565 src/Pods/Integrations/WPGraphQL/Settings.php:133
+#: src/Pods/Integrations/WPGraphQL/Settings.php:150
+#: src/Pods/Integrations/WPGraphQL/Settings.php:207
+#: src/Pods/Integrations/WPGraphQL/Settings.php:240
+msgid "ID only"
+msgstr "ID のみ"
+
+#: classes/PodsAdmin.php:4364 classes/PodsAdmin.php:4620
+msgid "REST API"
+msgstr "REST API"
+
+#: classes/PodsAdmin.php:4426
+msgid "Allow All Fields To Be Updated"
+msgstr "すべてのフィールドの更新を許可"
+
+#: classes/PodsAdmin.php:4501
+msgid "Read/Write"
+msgstr "読み込み/書き込み"
+
+#: classes/PodsAdmin.php:4388
+msgid "Add REST API support for this Pod."
+msgstr "この Pod をサポートする REST API を追加する。"
+
+#: classes/PodsAdmin.php:4410
+msgid "Show all fields in REST API. If unchecked fields must be enabled on a field by field basis."
+msgstr "REST API のすべてのフィールドを表示します。未チェックにすると各フィールド単位で有効にする必要があります。"
+
+#: classes/PodsAdmin.php:4427
+msgid "Allow all fields to be updated via the REST API. If unchecked fields must be enabled on a field by field basis."
+msgstr "REST API から全てのフィールドを更新可能にする。未チェックにすると各フィールド単位で有効にする必要があります。"
+
+#: classes/PodsAdmin.php:4547
+msgid "Relationship Field Options"
+msgstr "リレーションシップフィールドのオプション"
+
+#: classes/PodsAdmin.php:4505
+msgid "Should this field be readable via the REST API? You must enable REST API support for this Pod."
+msgstr "REST API 経由でこのフィールドを読み込み可能にしますか? この Pod の REST API サポートを有効にする必要があります。"
+
+#: src/Pods/Admin/Config/Field.php:219
+msgid "Required"
+msgstr "必須"
+
+#: src/Pods/Admin/Config/Pod.php:958 ui/admin/widgets/field.php:21
+#: ui/admin/widgets/form.php:21 ui/admin/widgets/list.php:23
+#: ui/admin/widgets/single.php:23 ui/admin/widgets/view.php:21
+msgid "Title"
+msgstr "タイトル"
+
+#: src/Pods/Admin/Config/Field.php:598 src/Pods/Admin/Config/Field.php:599
+#: src/Pods/Admin/Config/Field.php:602
+msgid "Other"
+msgstr "その他"
+
+#: ui/admin/setup-add.php:514
+msgid "Taxonomy"
+msgstr "タクソノミー"
+
+#: ui/admin/setup-add.php:260
+msgid "Menu Label"
+msgstr "メニューラベル"
+
+#: components/I18n/I18n.php:822 src/Pods/Admin/Config/Group.php:230
+#: ui/fields/color.php:20
+msgid "Default"
+msgstr "デフォルト"
+
+#: classes/PodsAPI.php:1089 classes/PodsInit.php:2041
+#: src/Pods/Admin/Config/Pod.php:427 src/Pods/Admin/Config/Pod.php:973
+msgid "Featured Image"
+msgstr "アイキャッチ画像"
+
+#: ui/admin/upgrade/backup.php:16
+msgid "Coupon Code"
+msgstr "クーポンコード"
+
+#: src/Pods/Admin/Config/Pod.php:1004
+msgid "Page Attributes"
+msgstr "ページ属性"
+
+#: src/Pods/Admin/Config/Pod.php:979
+msgid "Excerpt"
+msgstr "抜粋"
+
+#: src/Pods/Admin/Config/Pod.php:999
+msgid "Revisions"
+msgstr "リビジョン"
+
+#: src/Pods/Admin/Config/Pod.php:984
+msgid "Trackbacks"
+msgstr "トラックバック"
+
+#: ui/admin/setup-add.php:237
+msgid "Plural Label"
+msgstr "複数形のラベル"
+
+#: classes/fields/color.php:39 classes/fields/color.php:97
+#: ui/fields/color.php:21
+msgid "Select Color"
+msgstr "色を選択"
+
+#: ui/fields/color.php:22
+msgid "Current Color"
+msgstr "現在の色"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:109
+#: ui/admin/upgrade/upgrade_2_0_0.php:217
+msgid "Templates"
+msgstr "テンプレート"
+
+#: ui/admin/setup-add.php:473
+msgid "Post Type"
+msgstr "投稿タイプ"
+
+#: ui/admin/shortcode.php:528
+msgid "Insert"
+msgstr "挿入"
+
+#: src/Pods/Admin/Config/Field.php:192
+msgid "Related Table"
+msgstr "関連テーブル"
+
+#: ui/admin/widgets/list.php:94
+msgid "After Content"
+msgstr "コンテンツの後"
+
+#: ui/admin/widgets/list.php:82
+msgid "Before Content"
+msgstr "コンテンツの前"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:260
+#: ui/admin/upgrade/upgrade_2_1_0.php:107
+msgid "Cleanup"
+msgstr "クリーンアップ"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:127
+#: ui/admin/upgrade/upgrade_2_0_0.php:235
+msgid "Helpers"
+msgstr "ヘルパー"
+
+#: ui/admin/shortcode.php:446 ui/admin/widgets/form.php:49
+msgid "ID or Slug"
+msgstr "ID またはスラッグ"
+
+#: src/Pods/Admin/Config/Pod.php:954
+msgid "Supports"
+msgstr "サポート"
+
+#: src/Pods/Admin/Config/Field.php:538
+msgid "-- Select Table --"
+msgstr "-- テーブルを選択 --"
+
+#. Plugin Name of the plugin
+#: init.php
+msgid "Pods - Custom Content Types and Fields"
+msgstr "Pods - Custom Content Types and Fields"
+
+#: ui/admin/shortcode.php:373
+msgid "Choose a Pod"
+msgstr "Pod を選択"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:122
+msgid "Upgrade Complete!"
+msgstr "アップグレード完了"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:80
+msgid "During this process your Relationships will be optimized."
+msgstr "この処理でリレーションシップが最適化されます。"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:37
+msgid "We need to run a few updates to your database to optimize your relationship data."
+msgstr "リレーションシップデータの最適化のため、データーベースを更新する必要があります。"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:172
+msgid "1.x Updates"
+msgstr "1.x アップデート"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:100
+msgid "Item Indexes"
+msgstr "アイテムインデックス"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:91 ui/admin/upgrade/upgrade_2_0_0.php:199
+#: ui/admin/upgrade/upgrade_2_1_0.php:69 ui/admin/upgrade/upgrade_2_1_0.php:98
+msgid "Relationships"
+msgstr "リレーションシップ"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:59
+msgid "Preparing Your Content for Migration"
+msgstr "更新に備えてコンテンツを準備しています"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:23 ui/admin/upgrade/upgrade_2_1_0.php:23
+msgid "Prepare"
+msgstr "準備"
+
+#: ui/admin/upgrade/backup.php:29
+msgid "Click to sign up"
+msgstr "クリックしてサインアップ"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:12 ui/admin/upgrade/upgrade_2_1_0.php:12
+msgid "Upgrade Pods"
+msgstr "Pods の更新"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:118
+#: ui/admin/upgrade/upgrade_2_0_0.php:226
+msgid "Pod Pages"
+msgstr "Pod のページ"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:88
+msgid "Optimizing Your Relationships"
+msgstr "リレーションシップを最適化中"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:162
+msgid "Migrating Your Content"
+msgstr "コンテンツの移行中"
+
+#: ui/admin/upgrade/backup.php:27
+msgid "1 free month"
+msgstr "1ヶ月無料"
+
+#: ui/admin/upgrade/backup.php:14
+msgid "Receive 25% off"
+msgstr "25%割引を受け取る"
+
+#: ui/admin/upgrade/backup.php:7
+msgid "We recommend that you back your database up, it can really save you in a bind or a really weird situation that you may not be expecting. Check out a few options we think are <em>great</em> below."
+msgstr "予想しない謎の状況やトラブルが起きた場合に備え、データベースのバックアップを取ることをおすすめします。以下に<em>オススメ</em>の選択肢を示します。"
+
+#: src/Pods/Admin/Config/Pod.php:1703
+msgid "If you delete the \"name\" field, we need to specify the field to use as your primary title field. This field will serve as an index of your content. Most commonly this field represents the name of a person, place, thing, or a summary field."
+msgstr "「名称」のフィールドを削除すると、メインのタイトルフィールドとして使うフィールドを指定する必要があります。このフィールドはコンテンツのインデックスの役目を果たします。通常、このフィールドは人名、地名、物の名前、またはサマリーのフィールドを表します。"
+
+#: src/Pods/Admin/Config/Pod.php:1384
+msgid "Function to call when updating counts"
+msgstr "カウントを更新するときに呼び出す関数"
+
+#: src/Pods/Admin/Config/Pod.php:1370
+msgid "Custom Query Var Name"
+msgstr "カスタムクエリー変数名"
+
+#: src/Pods/Admin/Config/Pod.php:1335
+msgid "Hierarchical Permalinks"
+msgstr "階層的なパーマリンク"
+
+#: src/Pods/Admin/Config/Pod.php:1018
+msgid "Comma-separated list of custom \"supports\" values to pass to register_post_type."
+msgstr "register_post_type に渡されるカスタムな\"サポート\"値のカンマで区切ったリスト。"
+
+#: src/Pods/Admin/Config/Pod.php:369
+msgid "Not Found"
+msgstr "見つかりません"
+
+#: src/Pods/Admin/Config/Field.php:559
+msgid "No Related Fields Found"
+msgstr "関連するフィールドはありません"
+
+#: src/Pods/Admin/Config/Field.php:707
+msgid "Unique"
+msgstr "ユニーク"
+
+#: src/Pods/Admin/Config/Field.php:188
+msgid "One option per line, use <em>value|Label</em> for separate values and labels"
+msgstr "一行に選択肢をひとつ指定。 値と表示ラベルを分けるには <em>値|ラベル</em> とする"
+
+#: src/Pods/Admin/Config/Field.php:180
+msgid "Custom Defined Options"
+msgstr "カスタム定義設定"
+
+#: ui/admin/setup-add.php:416
+msgid "Post Types (Posts, Pages, etc..)"
+msgstr "投稿タイプ (投稿、ページ、その他)"
+
+#: ui/admin/setup-add.php:403
+msgid "Extend an Existing Content Type"
+msgstr "既存のコンテンツタイプを拡張する"
+
+#: ui/admin/setup-add.php:374 ui/admin/setup-add.php:544
+msgid "Meta Based (WP Default)"
+msgstr "メタベース (WPデフォルト)"
+
+#: ui/admin/setup-add.php:375 ui/admin/setup-add.php:545
+msgid "Table Based"
+msgstr "テーブルベース"
+
+#: src/Pods/Admin/Config/Pod.php:149 ui/admin/setup-add.php:225
+msgid "Singular Label"
+msgstr "単数形のラベル"
+
+#: src/Pods/Blocks/Types/Field.php:103 src/Pods/Blocks/Types/Form.php:163
+#: src/Pods/Blocks/Types/Item_List.php:211
+#: src/Pods/Blocks/Types/Item_Single.php:167
+#: src/Pods/Blocks/Types/Item_Single_List_Fields.php:67
+#: src/Pods/Blocks/Types/Related_Item_List.php:94 ui/admin/setup-add.php:317
+#: ui/admin/setup-add.php:336
+msgid "Pod Name"
+msgstr "Podの名称"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:51
+msgid "We will prepare your relationships for the upgrade. If any issues are found they will be displayed below for your review. Be sure to backup your database before continuing onto the next step for the Upgrade."
+msgstr "アップグレードのため、リレーションシップの準備を行います。問題が発生した場合、以下に表示されます。アップグレードの次のステップに進む前に、必ずデータベースのバックアップを作成してください。"
+
+#: src/Pods/Admin/Config/Pod.php:1017
+msgid "Advanced Supports"
+msgstr "拡張サポート"
+
+#: src/Pods/Admin/Config/Field.php:206
+msgid "Bi-directional Field"
+msgstr "双方向フィールド"
+
+#: ui/admin/shortcode.php:357
+msgid "Display a field from a single Pod item"
+msgstr "単一の Pod 項目からフィールドを表示する"
+
+#: ui/admin/shortcode.php:356
+msgid "List multiple Pod items"
+msgstr "複数の Pod 項目をリスト表示する"
+
+#: ui/admin/shortcode.php:358
+msgid "Display a field from this item"
+msgstr "この項目からフィールドを表示する"
+
+#: src/Pods/Admin/Config/Pod.php:1696
+msgid "Detail Page URL"
+msgstr "詳細ページの URL"
+
+#. Author URI of the plugin
+#: init.php
+msgid "https://pods.io/about/"
+msgstr "https://pods.io/about/"
+
+#. Plugin URI of the plugin
+#: init.php
+msgid "https://pods.io/"
+msgstr "https://pods.io/"
+
+#: ui/admin/upgrade/backup.php:33
+msgid "A service that provides realtime continuous backups, restores, and security scanning."
+msgstr "リアルタイムで継続的なバックアップ、リストア、セキュリティスキャン機能を提供するサービスです。"
+
+#: src/Pods/Admin/Config/Pod.php:1702
+msgid "Title Field"
+msgstr "タイトルフィールド"
+
+#. Author of the plugin
+#: init.php
+msgid "Pods Framework Team"
+msgstr "Pods フレームワークチーム"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:272
+#: ui/admin/upgrade/upgrade_2_1_0.php:119
+msgid "Start using Pods"
+msgstr "Pods を使ってみる"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:51
+msgid "We will prepare all of your Pods, Settings, and Content for migration. If any issues are found they will be displayed below for your review. Be sure to backup your database before continuing onto the next step for Migration."
+msgstr "移行に備えて、全ての Pods、設定、コンテンツを準備します。問題が発生した場合、以下に表示されます。移行の次のステップに進む前にデータベースを必ずバックアップしてください。"
+
+#: ui/admin/shortcode.php:433
+msgid "Pods Page"
+msgstr "Pods ページ"
+
+#: ui/admin/shortcode.php:362
+msgid "Embed content from a Pods Page"
+msgstr "Pods ページからコンテンツを埋め込む"
+
+#: src/Pods/Admin/Config/Field.php:215
+msgid "Bi-directional fields will update their related field for any item you select. This feature is only available for two relationships between two Pods.<br /><br />For example, when you update a Parent pod item to relate to a Child item, when you go to edit that Child item you will see the Parent pod item selected."
+msgstr "双方向フィールドでは、選択したアイテムに関わらず関連するフィールドを更新します。この機能は2つの Pod 間に設定した2つのリレーションシップでのみ利用可能です。<br /><br />例えば、子アイテムに関連づけられた親 Pod のアイテムを更新し、子アイテムの編集を行おうとすると、親 Pod アイテムが選択されているのがわかります。"
+
+#: ui/admin/shortcode.php:352
+msgid "What would you like to do?"
+msgstr "どのようにしますか?"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:37
+msgid "Due to a number of optimizations in Pods 2.x, we need to run a few updates to your database. This should not remove or change your existing Pod data from 1.x, so if you wish to rollback to Pods 1.x - you can easily do that."
+msgstr "Pods 2.x では多くの最適化が行われたため、ご使用のデータベースを更新する必要があります。この作業では Pods 1.x の既存データを削除・変更はしません。そのため、Pods 1.x に簡単にロールバックできます。"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:154
+msgid "During this process your Pods, Settings, and Content will be migrated into the optimized Pods 2.x architecture. We will not delete any of your old data, the tables will remain until you choose to clean them up after a successful upgrade."
+msgstr "この処理によりご利用の Pods 、設定、コンテンツが、最適化された Pods 2.x のアーキテクチャに更新されます。古いデータは削除されないので、更新の成功後に削除しない限りテーブルは残されます。"
+
+#. Description of the plugin
+#: init.php
+msgid "Pods is a framework for creating, managing, and deploying customized content types and fields"
+msgstr "Pods はカスタマイズされたコンテンツタイプとフィールドの生成、管理、利用を行うフレームワークです。"
+
+#: ui/admin/upgrade/upgrade_2_1_0.php:59
+msgid "Preparing Your Relationships for Upgrade"
+msgstr "リレーションシップの更新を準備中"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:275
+msgid "Migration Complete!"
+msgstr "移行が完了しました!"
+
+#: src/Pods/Integrations/Jetpack.php:34
+msgid "Jetpack Markdown Support"
+msgstr "Jetpack のマークダウンサポート"
+
+#: src/Pods/Integrations/Jetpack.php:28
+msgid "Jetpack Publicize Support"
+msgstr "Jetpack のパブリサイズサポート"
+
+#: src/Pods/Integrations/YARPP.php:28
+msgid "YARPP Support"
+msgstr "YARPP のサポート"
+
+#: src/Pods/Admin/Config/Pod.php:384
+msgid "Not Found in Trash"
+msgstr "ゴミ箱の中に見つかりません"
+
+#: src/Pods/Admin/Config/Pod.php:1377
+msgid "Remember order saved on Post Types"
+msgstr "投稿タイプで保存した順序を記録する"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:139
+#: ui/admin/upgrade/upgrade_2_0_0.php:247
+msgid "Content"
+msgstr "内容"
+
+#: src/Pods/Admin/Config/Pod.php:968
+msgid "Author"
+msgstr "投稿者"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:20 ui/admin/upgrade/upgrade_2_1_0.php:20
+msgid "Getting Started"
+msgstr "はじめてみよう"
+
+#: classes/fields/file.php:580 classes/PodsI18n.php:186
+msgid "Allowed Files"
+msgstr "アップロードできるファイル"
+
+#: src/Pods/Admin/Config/Field.php:154
+msgid "Field Type"
+msgstr "フィールドタイプ"
+
+#: src/Pods/Whatsit/Block.php:40
+msgid "Options"
+msgstr "オプション"
+
+#: ui/admin/view.php:51 ui/forms/type/post.php:80
+msgid "Created on"
+msgstr "作成日時"
+
+#: includes/general.php:2635 includes/general.php:2654
+#: includes/general.php:2675
+msgid "NOTICE"
+msgstr "お知らせ"
+
+#: src/Pods/Admin/Config/Pod.php:272 ui/admin/setup-add.php:105
+msgid "Back to Manage"
+msgstr "一覧へ戻る"
+
+#: ui/admin/setup-add.php:187
+msgid "Create a New Content Type"
+msgstr "新規コンテンツタイプの作成"
+
+#: ui/admin/setup-add.php:193 ui/admin/setup-add.php:410
+msgid "Content Type"
+msgstr "コンテンツタイプ"
+
+#: components/Roles/Roles.php:69 components/Roles/Roles.php:240
+msgid "%s User"
+msgid_plural "%s Users"
+msgstr[0] "%s ユーザー"
+
+#: components/Roles/ui/edit.php:46 ui/forms/form.php:179
+msgid "Save"
+msgstr "保存"
+
+#: components/Templates/includes/auto-template/Pods_Templates_Auto_Template_Settings.php:331
+msgid "Replace"
+msgstr "置換"
+
+#: includes/data.php:2084
+msgid "and"
+msgstr "と"
+
+#: components/Roles/Roles.php:92
+msgid "Capabilities"
+msgstr "権限"
+
+#: ui/admin/view.php:60 ui/forms/type/post.php:89
+msgid "Last Modified"
+msgstr "最終編集日"
+
+#: components/Pages.php:413
+msgid "Page"
+msgstr "固定ページ"
+
+#: components/Migrate-Packages/ui/wizard.php:339
+#: components/Migrate-PHP/ui/wizard.php:188
+msgid "Continue"
+msgstr "続ける"
+
+#: ui/admin/setup-add.php:151
+msgid "Extend any existing content type within WordPress, including <strong>Post Types</strong> (Posts, Pages, etc), <strong>Taxonomies</strong> (Categories, Tags, etc), <strong>Media</strong>, <strong>Users</strong>, or <strong>Comments</strong>."
+msgstr "WordPress 内の既存コンテンツタイプを次の内容について拡張します：<strong>投稿タイプ</strong> (投稿、固定ページなど)、<strong>タクソノミー</strong> (カテゴリ、タグなど)、<strong>メディア</strong>、<strong>ユーザー</strong>、<strong>コメント</strong>."
+
+#: ui/admin/setup-add.php:141
+msgid "Create entirely new content types using <strong>Post Types</strong>, <strong>Taxonomies</strong>, or <strong>Custom Settings Pages</strong>."
+msgstr "<strong>投稿タイプ</strong>、<strong>タクソノミー</strong>、または<strong>カスタム設定ページ</strong>を使用して全く新しいコンテンツタイプを作成する。"
+
+#: ui/admin/setup-add.php:184
+msgid "Creating a new Content Type allows you to control exactly what that content type does, how it acts like, the fields it has, and the way you manage it."
+msgstr "新しいコンテンツタイプの作成では、その動作、振る舞い、保持するフィールド、管理方法を操作できます。"
+
+#: ui/admin/settings-settings.php:118
+msgid "Clear Pods Cache"
+msgstr "Pods のキャッシュをクリア"
+
+#: classes/PodsAdmin.php:545 ui/admin/setup-add.php:100
+msgid "Add New Pod"
+msgstr "新規 Pod 追加"
+
+#: ui/admin/settings.php:28
+msgid "Cleanup &amp; Reset"
+msgstr "クリーンアップとリセット"
+
+#: ui/admin/settings-reset.php:243 ui/admin/settings-reset.php:265
+msgid "Deactivate and Delete Pods data"
+msgstr "データの削除と Pods の無効化"
+
+#: ui/admin/settings-reset.php:238
+msgid "Reset Pods settings and data"
+msgstr "Pods の設定とデータをリセット"
+
+#: ui/admin/settings-reset.php:206
+msgid "This will delete Pods 2.x settings, data, and deactivate itself once done. Your database will be as if Pods 2.x never existed."
+msgstr "Pods 2.x の設定データを削除し、プラグインを無効化します。データベースは Pods 2.x が存在しなかったような状態になります。"
+
+#: ui/admin/components-admin.php:20
+msgid "Settings saved successfully."
+msgstr "設定は正しく保存されました。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:920
+msgid "Pod <strong>%s</strong> not found, items cannot be migrated"
+msgstr "Pod <strong>%s</strong> が見つかりません。アイテムは移行できません"
+
+#: includes/general.php:1049
+msgid "%1$s has been <strong>deprecated</strong> since Pods version %2$s with no alternative available."
+msgstr "Pods バージョン %2$s より代替手段がないため、%1$s の使用は<strong>非推奨</strong>となっています。"
+
+#: includes/general.php:1047
+msgid "%1$s has been <strong>deprecated</strong> since Pods version %2$s! Use %3$s instead."
+msgstr "%1$s の使用は、Pods バージョン %2$s で<strong>非推奨</strong>となっています。代わりに %3$s を使用してください。"
+
+#: includes/general.php:329
+msgid "The following issues occurred:"
+msgstr "以下の問題が発生しました: "
+
+#: includes/general.php:327
+msgid "The following issue occurred:"
+msgstr "以下の問題が発生しました:"
+
+#: includes/general.php:334
+msgid "An unknown error has occurred"
+msgstr "不明なエラーが発生しました"
+
+#: ui/admin/settings-reset.php:181
+msgid "Delete Pods 1.x data"
+msgstr "Pods 1.x のデータを削除する"
+
+#: ui/admin/settings-reset.php:187
+msgid "Delete Pods 1.x settings and data"
+msgstr "Pods 1.x 設定とデータの削除"
+
+#: components/Pages.php:390
+msgid "Redirect to WP Login page"
+msgstr "WP ログインページへリダイレクト"
+
+#: ui/admin/setup-add.php:200
+msgid "Custom Taxonomy (like Categories or Tags)"
+msgstr "カスタムタクソノミー (カテゴリーやタグと同等)"
+
+#: ui/admin/setup-add.php:199
+msgid "Custom Post Type (like Posts or Pages)"
+msgstr "カスタム投稿タイプ (投稿や固定ページと同等)"
+
+#: classes/PodsAdmin.php:569 classes/PodsAdmin.php:590
+msgid "Pods Help"
+msgstr "Pods ヘルプ情報"
+
+#: ui/admin/settings-reset.php:199
+msgid "Reset Pods 2.x settings and data"
+msgstr "Pods 2.x の設定とデータをリセットする"
+
+#: components/Templates/includes/element-pod_reference.php:15
+msgid "Select Pod to use as reference"
+msgstr "参照として使用する Pod を選択"
+
+#: classes/PodsAdmin.php:972 ui/admin/upgrade/upgrade_2_0_0.php:82
+#: ui/admin/upgrade/upgrade_2_0_0.php:190 ui/admin/view.php:191
+#: ui/forms/type/post.php:407
+msgid "Fields"
+msgstr "フィールド"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:193 sql/upgrade/PodsUpgrade_2_0_0.php:892
+msgid "Invalid Pod."
+msgstr "無効な Pod です。"
+
+#: sql/upgrade/PodsUpgrade.php:214
+msgid "Upgrade method not found."
+msgstr "アップグレード方法が見つかりません。"
+
+#: sql/upgrade/PodsUpgrade.php:210
+msgid "Invalid upgrade method."
+msgstr "無効なアップグレード方法です。"
+
+#: sql/upgrade/PodsUpgrade.php:206
+msgid "Invalid upgrade process."
+msgstr "無効なアップグレードプロセスです。"
+
+#: includes/general.php:2656
+msgid "Please upgrade (or have your Hosting Provider upgrade it for you) your PHP version to continue."
+msgstr "続けるには使用中の PHP を新しいバージョンに更新 (またはホスティングプロバイダに依頼) してください。"
+
+#: includes/general.php:2677
+msgid "Please upgrade (or have your Hosting Provider upgrade it for you) your MySQL version to continue."
+msgstr "続けるには使用中の MySQL を新しいバージョンに更新 (またはホスティングプロバイダに依頼) してください。"
+
+#: includes/general.php:2637
+msgid "Please upgrade your WordPress to continue."
+msgstr "続けるにはお使いの WordPress をアップグレードしてください。"
+
+#: ui/forms/type/post.php:344
+msgid "Enter name here"
+msgstr "ここに名前を入れる"
+
+#: ui/admin/view.php:132 ui/forms/type/post.php:238
+msgid "Next %s"
+msgstr "次の %s"
+
+#: ui/admin/view.php:124 ui/forms/type/post.php:230
+msgid "Previous %s"
+msgstr "前の %s"
+
+#: ui/admin/view.php:114 ui/forms/type/post.php:220
+msgid "Navigate"
+msgstr "ナビゲート"
+
+#: ui/admin/settings-reset.php:183
+msgid "This will delete all of your Pods 1.x data, it's only recommended if you've verified your data has been properly migrated into Pods 2.x."
+msgstr "この操作により Pods 1.x のデータがすべて削除されます。これは Pods 2.x へ正しくデータが移行されたのを確認した場合のみ行ってください。"
+
+#: ui/admin/settings-reset.php:192
+msgid "Reset Pods 2.x"
+msgstr "Pods 2.x をリセットする"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:910
+msgid "Pod table not found, items cannot be migrated"
+msgstr "Pod テーブルが見つからないため、アイテムを移行できません。"
+
+#: components/Roles/ui/add.php:106 components/Roles/ui/edit.php:118
+msgid "Custom Capabilities"
+msgstr "カスタム権限"
+
+#: components/Roles/ui/add.php:106 components/Roles/ui/edit.php:118
+msgid "These capabilities will automatically be created and assigned to this role"
+msgstr "これらの権限は自動的に生成され、この権限グループに割り当てられます"
+
+#: components/Roles/ui/add.php:72 components/Roles/ui/edit.php:82
+msgid "Toggle All Capabilities on / off"
+msgstr "全ての権限を切り替える"
+
+#: components/Roles/ui/add.php:61
+msgid "Choose below which Capabilities you would like this new user role to have."
+msgstr "新規の権限グループに付与する権限を以下から選択してください。"
+
+#: components/Roles/ui/add.php:11
+msgid "Roles &amp; Capabilities: Add New Role"
+msgstr "権限グループと権限: 新規権限グループの追加"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:906
+msgid "Pod Types table not found, items cannot be migrated"
+msgstr "Pod タイプテーブルが見つかりません。アイテムを移行できません。"
+
+#: ui/admin/settings-reset.php:204 ui/admin/settings-reset.php:211
+msgid "Deactivate and Delete Pods 2.x data"
+msgstr "Pods 2.x のデータ削除と無効化"
+
+#: components/Pages.php:400
+msgid "Redirect to a Custom URL"
+msgstr "カスタム URL へリダイレクト"
+
+#: ui/admin/settings-reset.php:198
+msgid ""
+"Are you sure you want to do this?\n"
+"\n"
+"This is a good time to make sure you have a backup. We are deleting all of the data that surrounds 2.x, resetting it to a clean first install."
+msgstr ""
+"本当にこの操作を行いますか?\n"
+"\n"
+"バックアップを作成したか確認してください。これにより、2.x 関連のデータはすべて削除され、初回インストールの状態にリセットされます。"
+
+#: ui/admin/settings-reset.php:207
+msgid "<strong>Please Note:</strong> This does not remove any items from any Post Types, Taxonomies, Media, Users, or Comments data you have added/modified."
+msgstr "<strong>ご注意:</strong> この操作では、あなたが追加、もしくは変更した投稿タイプ、タクソノミー、メディア、ユーザー、コメントデータは削除されません。"
+
+#: components/Roles/ui/add.php:65 components/Roles/ui/edit.php:73
+msgid "Assign the Capabilities for"
+msgstr "次の権限を割り当てる: "
+
+#: components/Templates/includes/auto-template/Pods_Templates_Auto_Template_Settings.php:330
+msgid "Before"
+msgstr "更新前"
+
+#: components/Templates/Templates.php:173
+msgid "Show to Admins Only"
+msgstr "管理者だけに表示"
+
+#: ui/admin/setup-add.php:417
+msgid "Taxonomies (Categories, Tags, etc..)"
+msgstr "タクソノミー (カテゴリ、タグなど)"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:902
+msgid "New table not found, items cannot be migrated"
+msgstr "新規テーブルが見つかりません。項目は移行できません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:898
+msgid "Table not found, items cannot be migrated"
+msgstr "テーブルが見つかりません。項目は移行できません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:587
+msgid "Pod <strong>%s</strong> not found, relationships cannot be migrated"
+msgstr "Pod <strong>%s</strong> が見つかりません。リレーションシップは移行できません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:242
+msgid "is a field in this pod, but was not found in the table - the field data will not be migrated."
+msgstr "は、この Pod のフィールドですがテーブルには見つかりません。フィールドデータは移行されません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:236
+msgid "is a field in the table, but was not found in this pod - the field data will not be migrated."
+msgstr "は、テーブル内のフィールドですがこの Pod には見つかりません。フィールドデータは移行されません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:23 sql/upgrade/PodsUpgrade_2_0_0.php:47
+#: sql/upgrade/PodsUpgrade_2_0_0.php:71 sql/upgrade/PodsUpgrade_2_0_0.php:95
+#: sql/upgrade/PodsUpgrade_2_0_0.php:119 sql/upgrade/PodsUpgrade_2_0_0.php:143
+#: sql/upgrade/PodsUpgrade_2_0_0.php:167 sql/upgrade/PodsUpgrade_2_0_0.php:199
+msgid "Table not found, it cannot be migrated"
+msgstr "テーブルが見つからないため、移行できません。"
+
+#: sql/upgrade/PodsUpgrade_2_0_0.php:215
+msgid "Pod not found, it cannot be migrated"
+msgstr "Pod が見つからないため、移行できません。"
+
+#: components/Pages.php:274
+msgid "Page Template"
+msgstr "固定ページテンプレート"
+
+#: components/Pages.php:204 src/Pods/Admin/Config/Pod.php:645
+#: ui/admin/setup-add.php:248
+msgid "Page Title"
+msgstr "ページタイトル"
+
+#: components/Templates/includes/auto-template/Pods_Templates_Auto_Template_Settings.php:329
+msgid "After"
+msgstr "後"
+
+#: includes/general.php:1120
+msgid "Find out more"
+msgstr "さらに詳しく"
+
+#: components/Advanced-Relationships.php:63
+msgid "Themes"
+msgstr "テーマ"
+
+#: components/Advanced-Content-Types.php:51
+msgid "Advanced Content Type (separate from WP, blank slate, in its own table)"
+msgstr "拡張コンテンツタイプ (Wordpressとは別のテーブル使用)"
+
+#: classes/widgets/PodsWidgetForm.php:38 classes/widgets/PodsWidgetForm.php:59
+#: classes/widgets/PodsWidgetForm.php:74
+#: components/Builder/modules/form/PodsBuilderModuleForm.php:47
+#: components/Builder/modules/form/PodsBuilderModuleForm.php:145
+msgid "Submit"
+msgstr "送信"
+
+#: classes/fields/pick.php:3849
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "サウスジョージア・サウスサンドウィッチ諸島"
+
+#: classes/fields/pick.php:3897
+msgid "Åland Islands"
+msgstr "オーランド諸島"
+
+#: classes/fields/pick.php:3860
+msgid "São Tomé and Príncipe"
+msgstr "サントメ・プリンシペ"
+
+#: classes/fields/pick.php:3882
+msgid "United Kingdom"
+msgstr "イギリス"
+
+#: classes/fields/pick.php:3890
+msgid "Vietnam"
+msgstr "ベトナム"
+
+#: classes/fields/pick.php:3896
+msgid "Zimbabwe"
+msgstr "ジンバブエ"
+
+#: classes/fields/pick.php:3895
+msgid "Zambia"
+msgstr "ザンビア"
+
+#: classes/fields/pick.php:3894
+msgid "Yemen"
+msgstr "イエメン"
+
+#: classes/fields/pick.php:3889
+msgid "Venezuela"
+msgstr "ベネズエラ"
+
+#: classes/fields/pick.php:3886
+msgid "Uzbekistan"
+msgstr "ウズベキスタン"
+
+#: classes/fields/pick.php:3872
+msgid "Turkmenistan"
+msgstr "トルクメニスタン"
+
+#: classes/fields/pick.php:3879
+msgid "Ukraine"
+msgstr "ウクライナ"
+
+#: classes/fields/pick.php:3868
+msgid "Tonga"
+msgstr "トンガ"
+
+#: classes/fields/pick.php:3864
+msgid "Thailand"
+msgstr "タイ"
+
+#: classes/fields/pick.php:3885
+msgid "Uruguay"
+msgstr "ウルグアイ"
+
+#: classes/fields/pick.php:3878
+msgid "Uganda"
+msgstr "ウガンダ"
+
+#: classes/fields/pick.php:3862
+msgid "Tajikistan"
+msgstr "タジキスタン"
+
+#: classes/fields/pick.php:3863
+msgid "Tanzania"
+msgstr "タンザニア"
+
+#: classes/fields/pick.php:3870
+msgid "Tunisia"
+msgstr "チュニジア"
+
+#: classes/fields/pick.php:3866
+msgid "Togo"
+msgstr "トーゴ"
+
+#: classes/fields/pick.php:3857
+msgid "Sweden"
+msgstr "スウェーデン"
+
+#: classes/fields/pick.php:3858
+msgid "Switzerland"
+msgstr "スイス"
+
+#: classes/fields/pick.php:3859
+msgid "Syria"
+msgstr "シリア"
+
+#: classes/fields/pick.php:3871
+msgid "Turkey"
+msgstr "トルコ"
+
+#: classes/fields/pick.php:3874
+msgid "Tuvalu"
+msgstr "ツバル"
+
+#: classes/fields/pick.php:3887
+msgid "Vanuatu"
+msgstr "バヌアツ"
+
+#: classes/fields/pick.php:3893
+msgid "Western Sahara"
+msgstr "西サハラ"
+
+#: classes/fields/pick.php:3867
+msgid "Tokelau"
+msgstr "トケラウ"
+
+#: classes/fields/pick.php:3861
+msgid "Taiwan"
+msgstr "台湾"
+
+#: classes/fields/pick.php:3856
+msgid "Swaziland"
+msgstr "スワジランド"
+
+#: classes/fields/pick.php:3835
+msgid "Samoa"
+msgstr "サモア"
+
+#: classes/fields/pick.php:3843
+msgid "Singapore"
+msgstr "シンガポール"
+
+#: classes/fields/pick.php:3847
+msgid "Somalia"
+msgstr "ソマリア"
+
+#: classes/fields/pick.php:3846
+msgid "Solomon Islands"
+msgstr "ソロモン諸島"
+
+#: classes/fields/pick.php:3852
+msgid "Sri Lanka"
+msgstr "スリランカ"
+
+#: classes/fields/pick.php:3851
+msgid "Spain"
+msgstr "スペイン"
+
+#: classes/fields/pick.php:3854
+msgid "Suriname"
+msgstr "スリナム"
+
+#: classes/fields/pick.php:3853
+msgid "Sudan"
+msgstr "スーダン"
+
+#: classes/fields/pick.php:3848
+msgid "South Africa"
+msgstr "南アフリカ"
+
+#: classes/fields/pick.php:3844
+msgid "Slovakia"
+msgstr "スロバキア"
+
+#: classes/fields/pick.php:3845
+msgid "Slovenia"
+msgstr "スロベニア"
+
+#: classes/fields/pick.php:3831
+msgid "Saint Lucia"
+msgstr "セントルシア"
+
+#: classes/fields/pick.php:3842
+msgid "Sierra Leone"
+msgstr "シエラレオネ"
+
+#: classes/fields/pick.php:3838
+msgid "Senegal"
+msgstr "セネガル"
+
+#: classes/fields/pick.php:3837
+msgid "Saudi Arabia"
+msgstr "サウジアラビア"
+
+#: classes/fields/pick.php:3839
+msgid "Serbia"
+msgstr "セルビア"
+
+#: classes/fields/pick.php:3865
+msgid "Timor-Leste"
+msgstr "東ティモール"
+
+#: classes/fields/pick.php:3881
+msgid "United Arab Emirates"
+msgstr "アラブ首長国連邦"
+
+#: classes/fields/pick.php:3931
+msgid "Hawaii"
+msgstr "ハワイ"
+
+#: components/Builder/modules/list/PodsBuilderModuleList.php:117
+#: components/Builder/modules/list/PodsBuilderModuleList.php:134
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:121
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:138
+#: components/Templates/class-pods_templates.php:211
+#: src/Pods/Blocks/Types/Item_List.php:230
+#: src/Pods/Blocks/Types/Item_Single.php:192
+#: src/Pods/Blocks/Types/Related_Item_List.php:125 ui/admin/shortcode.php:397
+#: ui/admin/shortcode.php:413 ui/admin/widgets/list.php:57
+#: ui/admin/widgets/list.php:73 ui/admin/widgets/single.php:73
+#: ui/admin/widgets/single.php:89
+msgid "Template"
+msgstr "テンプレート"
+
+#: classes/fields/wysiwyg.php:43 src/Pods/Admin/Config/Pod.php:963
+msgid "Editor"
+msgstr "エディター"
+
+#: classes/fields/pick.php:3850
+msgid "South Korea"
+msgstr "韓国"
+
+#: classes/fields/pick.php:3883
+msgid "United States"
+msgstr "アメリカ合衆国"
+
+#: classes/fields/pick.php:3873
+msgid "Turks and Caicos Islands"
+msgstr "タークス・カイコス諸島"
+
+#: classes/fields/pick.php:3869
+msgid "Trinidad and Tobago"
+msgstr "トリニダード・トバゴ"
+
+#: classes/fields/pick.php:3830
+msgid "Saint Kitts and Nevis"
+msgstr "セントクリストファー・ネイビス"
+
+#: classes/fields/pick.php:3891
+msgid "Wake Island"
+msgstr "ウェーク島"
+
+#: classes/fields/link.php:51
+msgid "http://example.com/"
+msgstr "http://example.com/"
+
+#: components/Builder/modules/list/PodsBuilderModuleList.php:108
+#: components/Builder/modules/list/PodsBuilderModuleList.php:146
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:112
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:150
+#: src/Pods/Blocks/Types/Item_List.php:238
+#: src/Pods/Blocks/Types/Item_Single.php:200
+#: src/Pods/Blocks/Types/Related_Item_List.php:133 ui/admin/shortcode.php:400
+#: ui/admin/shortcode.php:422 ui/admin/widgets/list.php:60
+#: ui/admin/widgets/list.php:88 ui/admin/widgets/single.php:76
+#: ui/admin/widgets/single.php:98
+msgid "Custom Template"
+msgstr "カスタムテンプレート"
+
+#: classes/fields/pick.php:3920
+msgid "Alabama"
+msgstr "アラバマ州"
+
+#: classes/fields/pick.php:3921
+msgid "Alaska"
+msgstr "アラスカ州"
+
+#: classes/fields/pick.php:3922
+msgid "Arizona"
+msgstr "アリゾナ州"
+
+#: classes/fields/pick.php:3923
+msgid "Arkansas"
+msgstr "アーカンソー州"
+
+#: classes/fields/pick.php:3924
+msgid "California"
+msgstr "カリフォルニア州"
+
+#: src/Pods/Whatsit/Storage/Collection.php:39
+msgid "Code"
+msgstr "コード"
+
+#: classes/fields/pick.php:3925
+msgid "Colorado"
+msgstr "コロラド州"
+
+#: classes/fields/pick.php:3926
+msgid "Connecticut"
+msgstr "コネチカット州"
+
+#: classes/fields/pick.php:3927
+msgid "Delaware"
+msgstr "デラウェア州"
+
+#: classes/fields/pick.php:3928
+msgid "District Of Columbia"
+msgstr "コロンビア特別区"
+
+#: classes/fields/pick.php:3929
+msgid "Florida"
+msgstr "フロリダ州"
+
+#: classes/fields/pick.php:3932
+msgid "Idaho"
+msgstr "アイダホ州"
+
+#: classes/fields/pick.php:3933
+msgid "Illinois"
+msgstr "イリノイ州"
+
+#: classes/fields/pick.php:3935
+msgid "Iowa"
+msgstr "アイオワ州"
+
+#: classes/fields/pick.php:3936
+msgid "Kansas"
+msgstr "カンザス州"
+
+#: classes/fields/pick.php:3938
+msgid "Louisiana"
+msgstr "ルイジアナ州"
+
+#: classes/fields/pick.php:3939
+msgid "Maine"
+msgstr "メイン州"
+
+#: classes/fields/pick.php:3940
+msgid "Maryland"
+msgstr "メリーランド州"
+
+#: classes/fields/pick.php:3941
+msgid "Massachusetts"
+msgstr "マサチューセッツ州"
+
+#: classes/fields/pick.php:3942
+msgid "Michigan"
+msgstr "ミシガン州"
+
+#: classes/fields/pick.php:3943
+msgid "Minnesota"
+msgstr "ミネソタ州"
+
+#: classes/fields/pick.php:3944
+msgid "Mississippi"
+msgstr "ミシシッピー州"
+
+#: classes/fields/pick.php:3945
+msgid "Missouri"
+msgstr "ミズーリ州"
+
+#: classes/fields/pick.php:3947
+msgid "Nebraska"
+msgstr "ネブラスカ州"
+
+#: classes/fields/pick.php:3948
+msgid "Nevada"
+msgstr "ネバダ州"
+
+#: classes/fields/pick.php:3949
+msgid "New Hampshire"
+msgstr "ニューハンプシャー州"
+
+#: classes/fields/pick.php:3950
+msgid "New Jersey"
+msgstr "ニュージャージー州"
+
+#: classes/fields/pick.php:3951
+msgid "New Mexico"
+msgstr "ニューメキシコ州"
+
+#: classes/fields/pick.php:3953
+msgid "North Carolina"
+msgstr "ノースカロライナ州"
+
+#: classes/fields/pick.php:3955
+msgid "Ohio"
+msgstr "オハイオ州"
+
+#: classes/fields/pick.php:3956
+msgid "Oklahoma"
+msgstr "オクラホマ州"
+
+#: classes/fields/pick.php:3957
+msgid "Oregon"
+msgstr "オレゴン州"
+
+#: classes/fields/pick.php:3958
+msgid "Pennsylvania"
+msgstr "ペンシルベニア州"
+
+#: classes/fields/pick.php:3959
+msgid "Rhode Island"
+msgstr "ロードアイランド州"
+
+#: classes/fields/pick.php:3833
+msgid "Saint Pierre and Miquelon"
+msgstr "サンピエール・ミクロン島"
+
+#: classes/fields/pick.php:3841
+msgid "Seychelles"
+msgstr "セイシェル"
+
+#: classes/fields/pick.php:3960
+msgid "South Carolina"
+msgstr "サウスカロライナ州"
+
+#: classes/fields/pick.php:3961
+msgid "South Dakota"
+msgstr "サウスダコタ州"
+
+#: classes/fields/pick.php:3855
+msgid "Svalbard and Jan Mayen"
+msgstr "スバールバル諸島ヤンマイエン島"
+
+#: classes/fields/pick.php:3962
+msgid "Tennessee"
+msgstr "テネシー州"
+
+#: classes/fields/pick.php:3963
+msgid "Texas"
+msgstr "テキサス州"
+
+#: classes/fields/pick.php:3964
+msgid "Utah"
+msgstr "ユタ州"
+
+#: classes/fields/pick.php:3965
+msgid "Vermont"
+msgstr "バーモント州"
+
+#: classes/fields/pick.php:3966
+msgid "Virginia"
+msgstr "バージニア州"
+
+#: classes/fields/pick.php:3967
+msgid "Washington"
+msgstr "ワシントン州"
+
+#: classes/fields/pick.php:3968
+msgid "West Virginia"
+msgstr "ウェストバージニア州"
+
+#: classes/fields/pick.php:3969
+msgid "Wisconsin"
+msgstr "ウィスコンシン州"
+
+#: classes/fields/pick.php:3970
+msgid "Wyoming"
+msgstr "ワイオミング州"
+
+#: components/Migrate-ACF/ui/wizard.php:175
+#: components/Migrate-CPTUI/ui/wizard.php:174
+#: components/Migrate-Packages/ui/wizard.php:339
+#: components/Migrate-PHP/ui/wizard.php:188 components/Roles/ui/add.php:140
+#: ui/admin/setup-add.php:583
+msgid "Processing"
+msgstr "処理中"
+
+#: classes/fields/pick.php:3836
+msgid "San Marino"
+msgstr "サンマリノ"
+
+#: classes/fields/pick.php:3892
+msgid "Wallis and Futuna"
+msgstr "ウォリス・フツナ"
+
+#: components/Migrate-ACF/ui/wizard.php:174
+#: components/Migrate-CPTUI/ui/wizard.php:173
+#: components/Migrate-Packages/ui/wizard.php:338
+#: components/Migrate-PHP/ui/wizard.php:187 components/Roles/ui/add.php:139
+#: ui/admin/setup-add.php:582 ui/admin/upgrade/upgrade_2_0_0.php:271
+#: ui/admin/upgrade/upgrade_2_1_0.php:118
+msgid "Start Over"
+msgstr "やり直す"
+
+#: components/Migrate-ACF/ui/wizard.php:175
+#: components/Migrate-CPTUI/ui/wizard.php:174 components/Roles/ui/add.php:140
+#: ui/admin/setup-add.php:583 ui/admin/upgrade/upgrade_2_0_0.php:272
+#: ui/admin/upgrade/upgrade_2_1_0.php:119
+msgid "Next Step"
+msgstr "次のステップ"
+
+#: components/Migrate-ACF/ui/wizard.php:164
+#: components/Migrate-CPTUI/ui/wizard.php:163
+msgid "No Taxonomies were found."
+msgstr "タクソノミーがありません。"
+
+#: components/Migrate-ACF/ui/wizard.php:132
+#: components/Migrate-CPTUI/ui/wizard.php:131
+msgid "Available Taxonomies"
+msgstr "利用可能なタクソノミー"
+
+#: components/Migrate-ACF/ui/wizard.php:123
+#: components/Migrate-CPTUI/ui/wizard.php:122
+msgid "Choose Taxonomies to Import"
+msgstr "インポートするタクソノミーを選択"
+
+#: components/Migrate-ACF/ui/wizard.php:81
+#: components/Migrate-CPTUI/ui/wizard.php:80
+msgid "Available Post Types"
+msgstr "利用可能な投稿タイプ"
+
+#: components/Migrate-ACF/ui/wizard.php:72
+#: components/Migrate-CPTUI/ui/wizard.php:71
+msgid "Choose Post Types to Import"
+msgstr "インポートする投稿タイプを選択"
+
+#: classes/fields/pick.php:3840
+msgid "Serbia and Montenegro"
+msgstr "セルビア・モンテネグロ"
+
+#: classes/fields/pick.php:3888
+msgid "Vatican City"
+msgstr "バチカン市国"
+
+#: classes/fields/wysiwyg.php:58
+msgid "Editor Options"
+msgstr "エディター設定"
+
+#: components/Advanced-Relationships.php:46
+msgid "Database Tables"
+msgstr "データベーステーブル"
+
+#: components/Advanced-Relationships.php:70
+msgid "Page Templates"
+msgstr "ページテンプレート"
+
+#: components/Advanced-Relationships.php:77
+msgid "Sidebars"
+msgstr "サイドバー"
+
+#: components/Builder/modules/field/PodsBuilderModuleField.php:107
+#: components/Templates/includes/element-pod_reference-content.php:19
+#: components/Templates/includes/element-pod_reference.php:30
+#: ui/admin/shortcode.php:470 ui/admin/widgets/field.php:65
+msgid "Field"
+msgstr "フィールド"
+
+#: components/Builder/modules/field/PodsBuilderModuleField.php:92
+#: components/Builder/modules/form/PodsBuilderModuleForm.php:94
+#: components/Builder/modules/list/PodsBuilderModuleList.php:97
+#: components/Builder/modules/list/PodsBuilderModuleList.php:124
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:93
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:128
+#: components/Pages.php:297 ui/admin/shortcode.php:388
+#: ui/admin/widgets/field.php:44 ui/admin/widgets/form.php:44
+#: ui/admin/widgets/list.php:46 ui/admin/widgets/single.php:46
+msgid "None Found"
+msgstr "みつかりません"
+
+#: components/Builder/modules/field/PodsBuilderModuleField.php:99
+#: components/Builder/modules/form/PodsBuilderModuleForm.php:101
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:100
+#: src/Pods/Blocks/Types/Field.php:122 src/Pods/Blocks/Types/Form.php:182
+#: src/Pods/Blocks/Types/Item_Single.php:186
+#: src/Pods/Blocks/Types/Item_Single_List_Fields.php:86
+#: src/Pods/Blocks/Types/Related_Item_List.php:113
+#: ui/admin/widgets/field.php:50 ui/admin/widgets/single.php:52
+msgid "Slug or ID"
+msgstr "スラッグ、または ID"
+
+#: components/Migrate-ACF/ui/wizard.php:115
+#: components/Migrate-CPTUI/ui/wizard.php:114
+msgid "No Post Types were found."
+msgstr "投稿タイプがありません。"
+
+#: components/Migrate-ACF/ui/wizard.php:175
+#: components/Migrate-CPTUI/ui/wizard.php:174
+#: components/Migrate-Packages/ui/wizard.php:339
+#: components/Migrate-PHP/ui/wizard.php:188 components/Roles/ui/add.php:140
+#: ui/admin/setup-add.php:583
+msgid "Finished"
+msgstr "完了"
+
+#: ui/admin/upgrade/upgrade_2_0_0.php:26
+msgid "Migrate"
+msgstr "移管"
+
+#: components/Builder/modules/list/PodsBuilderModuleList.php:169
+#: src/Pods/Blocks/Types/Item_List.php:270
+#: src/Pods/Blocks/Types/Related_Item_List.php:165 ui/admin/shortcode.php:458
+#: ui/admin/widgets/list.php:106
+msgid "Order By"
+msgstr "並び順"
+
+#: classes/fields/pick.php:3934
+msgid "Indiana"
+msgstr "インディアナ州"
+
+#: classes/fields/pick.php:3937
+msgid "Kentucky"
+msgstr "ケンタッキー州"
+
+#: classes/fields/pick.php:3946
+msgid "Montana"
+msgstr "モンタナ"
+
+#: classes/fields/pick.php:3952
+msgid "New York"
+msgstr "ニューヨーク州"
+
+#: classes/fields/pick.php:3954
+msgid "North Dakota"
+msgstr "ノースダコタ州"
+
+#: components/Builder/modules/list/PodsBuilderModuleList.php:161
+#: src/Pods/Blocks/Types/Item_List.php:263
+#: src/Pods/Blocks/Types/Related_Item_List.php:158 ui/admin/shortcode.php:452
+#: ui/admin/widgets/list.php:100
+msgid "Limit"
+msgstr "制限"
+
+#: classes/fields/pick.php:3829
+msgid "Saint Helena"
+msgstr "セントヘレナ島"
+
+#: classes/fields/pick.php:3834
+msgid "Saint Vincent and the Grenadines"
+msgstr "セントビンセントとグレナディーン"
+
+#: classes/fields/pick.php:3832
+msgid "Saint Martin"
+msgstr "セント・マーチン"
+
+#: classes/fields/pick.php:763
+msgid "Image Sizes"
+msgstr "画像サイズ"
+
+#: classes/fields/pick.php:724 src/Pods/Admin/Config/Pod.php:1074
+#: src/Pods/Admin/Config/Pod.php:1075
+msgid "Taxonomies"
+msgstr "タクソノミー"
+
+#: classes/fields/datetime.php:129 classes/fields/pick.php:590
+msgid "Custom"
+msgstr "カスタム"
+
+#: classes/fields/pick.php:663 src/Pods/Admin/Config/Pod.php:1423
+#: src/Pods/Admin/Config/Pod.php:1424
+msgid "Post Types"
+msgstr "投稿タイプ"
+
+#: classes/fields/pick.php:3806
+msgid "Norway"
+msgstr "ノルウェー"
+
+#: classes/fields/pick.php:3800
+msgid "Nigeria"
+msgstr "ナイジェリア"
+
+#: classes/fields/pick.php:3798
+msgid "Nicaragua"
+msgstr "ニカラグア"
+
+#: classes/fields/pick.php:3799
+msgid "Niger"
+msgstr "ニジェール"
+
+#: classes/fields/pick.php:3790
+msgid "Namibia"
+msgstr "ナミビア"
+
+#: classes/fields/pick.php:3792
+msgid "Nepal"
+msgstr "ネパール"
+
+#: classes/fields/pick.php:3793
+msgid "Netherlands"
+msgstr "オランダ"
+
+#: classes/fields/pick.php:3797
+msgid "New Zealand"
+msgstr "ニュージーランド"
+
+#: classes/fields/pick.php:3787
+msgid "Morocco"
+msgstr "モロッコ"
+
+#: classes/fields/pick.php:3788
+msgid "Mozambique"
+msgstr "モザンビーク"
+
+#: classes/fields/pick.php:3779
+msgid "Mexico"
+msgstr "メキシコ"
+
+#: classes/fields/pick.php:3784
+msgid "Mongolia"
+msgstr "モンゴル"
+
+#: classes/fields/pick.php:3648
+msgid "Azerbaijan"
+msgstr "アゼルバイジャン"
+
+#: classes/fields/pick.php:3649
+msgid "Bahamas"
+msgstr "バハマ"
+
+#: classes/fields/pick.php:3825
+msgid "Russia"
+msgstr "ロシア"
+
+#: classes/fields/pick.php:3826
+msgid "Rwanda"
+msgstr "ルワンダ"
+
+#: classes/fields/pick.php:3824
+msgid "Romania"
+msgstr "ルーマニア"
+
+#: classes/fields/pick.php:3638
+msgid "Andorra"
+msgstr "アンドラ"
+
+#: classes/fields/pick.php:3639
+msgid "Angola"
+msgstr "アンゴラ"
+
+#: classes/fields/pick.php:3643
+msgid "Argentina"
+msgstr "アルゼンチン"
+
+#: classes/fields/pick.php:3646
+msgid "Australia"
+msgstr "オーストラリア"
+
+#: classes/fields/pick.php:3647
+msgid "Austria"
+msgstr "オーストリア"
+
+#: classes/fields/pick.php:3650
+msgid "Bahrain"
+msgstr "バーレーン"
+
+#: classes/fields/pick.php:3776
+msgid "Mauritius"
+msgstr "モーリシャス"
+
+#: classes/fields/pick.php:3782
+msgid "Moldova"
+msgstr "モルドバ"
+
+#: classes/fields/pick.php:3791
+msgid "Nauru"
+msgstr "ナウル"
+
+#: classes/fields/pick.php:3802
+msgid "Norfolk Island"
+msgstr "ノーフォーク島"
+
+#: classes/fields/pick.php:3814
+msgid "Papua New Guinea"
+msgstr "パプアニューギニア"
+
+#: classes/fields/pick.php:3817
+msgid "Peru"
+msgstr "ペルー"
+
+#: classes/fields/pick.php:3818
+msgid "Philippines"
+msgstr "フィリピン"
+
+#: classes/fields/pick.php:3820
+msgid "Poland"
+msgstr "ポーランド"
+
+#: classes/fields/pick.php:3821
+msgid "Portugal"
+msgstr "ポルトガル"
+
+#: classes/fields/pick.php:3645
+msgid "Aruba"
+msgstr "アルバ"
+
+#: classes/fields/pick.php:3694
+msgid "Denmark"
+msgstr "デンマーク"
+
+#: classes/fields/pick.php:3734
+msgid "Honduras"
+msgstr "ホンジュラス"
+
+#: classes/fields/pick.php:3727
+msgid "Guatemala"
+msgstr "グアテマラ"
+
+#: classes/fields/pick.php:3676
+msgid "Cayman Islands"
+msgstr "ケイマン諸島"
+
+#: classes/fields/pick.php:3678
+msgid "Chad"
+msgstr "チャド"
+
+#: classes/fields/pick.php:3679
+msgid "Chile"
+msgstr "チリ"
+
+#: classes/fields/pick.php:3680
+msgid "China"
+msgstr "中国"
+
+#: classes/fields/pick.php:3681
+msgid "Christmas Island"
+msgstr "クリスマス島"
+
+#: classes/fields/pick.php:3687
+msgid "Cook Islands"
+msgstr "クック諸島"
+
+#: classes/fields/pick.php:3695
+msgid "Djibouti"
+msgstr "ジブチ"
+
+#: classes/fields/pick.php:3707
+msgid "Falkland Islands"
+msgstr "フォークランド諸島"
+
+#: classes/fields/pick.php:3710
+msgid "Finland"
+msgstr "フィンランド"
+
+#: classes/fields/pick.php:3717
+msgid "Gambia"
+msgstr "ガンビア"
+
+#: classes/fields/pick.php:3723
+msgid "Greenland"
+msgstr "グリーンランド"
+
+#: classes/fields/pick.php:3729
+msgid "Guinea"
+msgstr "ギニア"
+
+#: classes/fields/pick.php:3732
+msgid "Haiti"
+msgstr "ハイチ"
+
+#: classes/fields/pick.php:3655
+msgid "Belize"
+msgstr "ベリーズ"
+
+#: classes/fields/pick.php:3677
+msgid "Central African Republic"
+msgstr "中央アフリカ共和国"
+
+#: classes/fields/pick.php:3697
+msgid "Dominican Republic"
+msgstr "ドミニカ共和国"
+
+#: classes/fields/pick.php:3716
+msgid "Gabon"
+msgstr "ガボン"
+
+#: classes/fields/pick.php:3724
+msgid "Grenada"
+msgstr "グレナダ"
+
+#: classes/fields/pick.php:3731
+msgid "Guyana"
+msgstr "ガイアナ"
+
+#: classes/fields/pick.php:3750
+msgid "Jordan"
+msgstr "ヨルダン"
+
+#: classes/fields/pick.php:3775
+msgid "Mauritania"
+msgstr "モーリタニア"
+
+#: classes/fields/pick.php:3769
+msgid "Malaysia"
+msgstr "マレーシア"
+
+#: classes/fields/pick.php:3766
+msgid "Macedonia"
+msgstr "マケドニア"
+
+#: classes/fields/pick.php:3767
+msgid "Madagascar"
+msgstr "マダガスカル"
+
+#: classes/fields/pick.php:3760
+msgid "Liberia"
+msgstr "リベリア"
+
+#: classes/fields/pick.php:3762
+msgid "Liechtenstein"
+msgstr "リヒテンシュタイン"
+
+#: classes/fields/pick.php:3763
+msgid "Lithuania"
+msgstr "リトアニア"
+
+#: classes/fields/pick.php:3756
+msgid "Laos"
+msgstr "ラオス"
+
+#: classes/fields/pick.php:3757
+msgid "Latvia"
+msgstr "ラトビア"
+
+#: classes/fields/pick.php:3758
+msgid "Lebanon"
+msgstr "レバノン"
+
+#: classes/fields/pick.php:3752
+msgid "Kenya"
+msgstr "ケニア"
+
+#: classes/fields/pick.php:3754
+msgid "Kuwait"
+msgstr "クウェート"
+
+#: classes/fields/pick.php:3755
+msgid "Kyrgyzstan"
+msgstr "キルギスタン"
+
+#: classes/fields/pick.php:3747
+msgid "Japan"
+msgstr "日本"
+
+#: classes/fields/pick.php:3746
+msgid "Jamaica"
+msgstr "ジャマイカ"
+
+#: classes/fields/pick.php:3751
+msgid "Kazakhstan"
+msgstr "カザフスタン"
+
+#: classes/fields/pick.php:3741
+msgid "Iraq"
+msgstr "イラク"
+
+#: classes/fields/pick.php:3745
+msgid "Italy"
+msgstr "イタリア"
+
+#: classes/fields/pick.php:3740
+msgid "Iran"
+msgstr "イラン"
+
+#: classes/fields/pick.php:3738
+msgid "India"
+msgstr "インド"
+
+#: classes/fields/pick.php:3739
+msgid "Indonesia"
+msgstr "インドネシア"
+
+#: classes/fields/pick.php:3737
+msgid "Iceland"
+msgstr "アイスランド"
+
+#: classes/fields/pick.php:3736
+msgid "Hungary"
+msgstr "ハンガリー"
+
+#: classes/fields/pick.php:3761
+msgid "Libya"
+msgstr "リビア"
+
+#: classes/fields/pick.php:3822
+msgid "Puerto Rico"
+msgstr "プエルトリコ"
+
+#: classes/fields/pick.php:3823
+msgid "Qatar"
+msgstr "カタール"
+
+#: classes/fields/pick.php:3812
+msgid "Panama"
+msgstr "パナマ"
+
+#: classes/fields/pick.php:3815
+msgid "Paraguay"
+msgstr "パラグアイ"
+
+#: classes/fields/pick.php:3809
+msgid "Pakistan"
+msgstr "パキスタン"
+
+#: classes/fields/pick.php:3807
+msgid "Oman"
+msgstr "オマーン"
+
+#: classes/fields/pick.php:3722
+msgid "Greece"
+msgstr "ギリシャ"
+
+#: classes/fields/pick.php:3719
+msgid "Germany"
+msgstr "ドイツ"
+
+#: classes/fields/pick.php:3720
+msgid "Ghana"
+msgstr "ガーナ"
+
+#: classes/fields/pick.php:3721
+msgid "Gibraltar"
+msgstr "ジブラルタル"
+
+#: classes/fields/pick.php:3711
+msgid "France"
+msgstr "フランス"
+
+#: classes/fields/pick.php:3708
+msgid "Faroe Islands"
+msgstr "フェロー諸島"
+
+#: classes/fields/pick.php:3706
+msgid "Ethiopia"
+msgstr "エチオピア"
+
+#: classes/fields/pick.php:3704
+msgid "Eritrea"
+msgstr "エリトリア"
+
+#: classes/fields/pick.php:3705
+msgid "Estonia"
+msgstr "エストニア"
+
+#: classes/fields/pick.php:3701
+msgid "Egypt"
+msgstr "エジプト"
+
+#: classes/fields/pick.php:3702
+msgid "El Salvador"
+msgstr "エルサルバドル"
+
+#: classes/fields/pick.php:3700
+msgid "Ecuador"
+msgstr "エクアドル"
+
+#: classes/fields/pick.php:3691
+msgid "Cyprus"
+msgstr "キプロス"
+
+#: classes/fields/pick.php:3689
+msgid "Croatia"
+msgstr "クロアチア"
+
+#: classes/fields/pick.php:3690
+msgid "Cuba"
+msgstr "キューバ"
+
+#: classes/fields/pick.php:3688
+msgid "Costa Rica"
+msgstr "コスタリカ"
+
+#: classes/fields/pick.php:3683
+msgid "Colombia"
+msgstr "コロンビア"
+
+#: classes/fields/pick.php:3684
+msgid "Comoros"
+msgstr "コモロ"
+
+#: classes/fields/pick.php:3672
+msgid "Cameroon"
+msgstr "カメルーン"
+
+#: classes/fields/pick.php:3673
+msgid "Canada"
+msgstr "カナダ"
+
+#: classes/fields/pick.php:3671
+msgid "Cambodia"
+msgstr "カンボジア"
+
+#: classes/fields/pick.php:3668
+msgid "Bulgaria"
+msgstr "ブルガリア"
+
+#: classes/fields/pick.php:3669
+msgid "Burkina Faso"
+msgstr "ブルキナファソ"
+
+#: classes/fields/pick.php:3659
+msgid "Bolivia"
+msgstr "ボリビア"
+
+#: classes/fields/pick.php:3661
+msgid "Botswana"
+msgstr "ボツワナ"
+
+#: classes/fields/pick.php:3663
+msgid "Brazil"
+msgstr "ブラジル"
+
+#: classes/fields/pick.php:3654
+msgid "Belgium"
+msgstr "ベルギー"
+
+#: classes/fields/pick.php:3651
+msgid "Bangladesh"
+msgstr "バングラデシュ"
+
+#: classes/fields/pick.php:3652
+msgid "Barbados"
+msgstr "バルバドス"
+
+#: classes/fields/pick.php:3653
+msgid "Belarus"
+msgstr "ベラルーシ"
+
+#: classes/fields/pick.php:3658
+msgid "Bhutan"
+msgstr "ブータン"
+
+#: classes/fields/pick.php:3670
+msgid "Burundi"
+msgstr "ブルンジ"
+
+#: classes/fields/pick.php:3742
+msgid "Ireland"
+msgstr "アイルランド"
+
+#: classes/fields/pick.php:3744
+msgid "Israel"
+msgstr "イスラエル"
+
+#: classes/fields/pick.php:3759
+msgid "Lesotho"
+msgstr "レソト"
+
+#: classes/fields/pick.php:3764
+msgid "Luxembourg"
+msgstr "ルクセンブルク"
+
+#: classes/fields/pick.php:3770
+msgid "Maldives"
+msgstr "モルディブ"
+
+#: classes/fields/pick.php:3771
+msgid "Mali"
+msgstr "マリ"
+
+#: classes/fields/pick.php:3773
+msgid "Marshall Islands"
+msgstr "マーシャル諸島"
+
+#: classes/fields/pick.php:3785
+msgid "Montenegro"
+msgstr "モンテネグロ"
+
+#: classes/fields/pick.php:751 classes/PodsAPI.php:11954
+#: src/Pods/Admin/Config/Pod.php:1441 ui/admin/setup-add.php:418
+msgid "Media"
+msgstr "メディア"
+
+#: classes/fields/pick.php:775 src/Pods/Admin/Config/Pod.php:1009
+msgid "Post Formats"
+msgstr "投稿フォーマット"
+
+#: classes/fields/pick.php:757 src/Pods/Admin/Config/Pod.php:994
+#: ui/admin/setup-add.php:420
+msgid "Comments"
+msgstr "コメント"
+
+#: classes/fields/pick.php:3726
+msgid "Guam"
+msgstr "グアム"
+
+#: classes/fields/pick.php:3730
+msgid "Guinea-Bissau"
+msgstr "ギニアビサウ"
+
+#: classes/fields/pick.php:3662
+msgid "Bouvet Island"
+msgstr "ブーベ島"
+
+#: classes/fields/pick.php:3728
+msgid "Guernsey"
+msgstr "ガーンジー"
+
+#: classes/fields/pick.php:3635
+msgid "Albania"
+msgstr "アルバニア"
+
+#: classes/fields/pick.php:3636
+msgid "Algeria"
+msgstr "アルジェリア"
+
+#: classes/fields/pick.php:3634
+msgid "Afghanistan"
+msgstr "アフガニスタン"
+
+#: classes/fields/pick.php:3667
+msgid "Brunei"
+msgstr "ブルネイ"
+
+#: classes/fields/pick.php:3692
+msgid "Czech Republic"
+msgstr "チェコ共和国"
+
+#: classes/fields/pick.php:3709
+msgid "Fiji"
+msgstr "フィジー"
+
+#: classes/fields/pick.php:3803
+msgid "North Korea"
+msgstr "北朝鮮"
+
+#: classes/fields/pick.php:3801
+msgid "Niue"
+msgstr "ニウエ"
+
+#: classes/fields/pick.php:3796
+msgid "New Caledonia"
+msgstr "ニューカレドニア"
+
+#: classes/fields/pick.php:3772
+msgid "Malta"
+msgstr "マルタ"
+
+#: classes/fields/pick.php:3753
+msgid "Kiribati"
+msgstr "キリバス"
+
+#: classes/fields/pick.php:3783
+msgid "Monaco"
+msgstr "モナコ"
+
+#: classes/fields/pick.php:3665
+msgid "British Indian Ocean Territory"
+msgstr "イギリス領インド洋地域"
+
+#: classes/fields/pick.php:3718 classes/fields/pick.php:3930
+msgid "Georgia"
+msgstr "ジョージア"
+
+#: classes/fields/pick.php:3780
+msgid "Micronesia"
+msgstr "ミクロネシア"
+
+#: classes/fields/pick.php:3743
+msgid "Isle of Man"
+msgstr "マン島"
+
+#: classes/fields/pick.php:3660
+msgid "Bosnia and Herzegovina"
+msgstr "ボスニア・ヘルツェゴビナ"
+
+#: classes/fields/pick.php:3819
+msgid "Pitcairn Islands"
+msgstr "ピトケアン諸島"
+
+#: classes/fields/pick.php:3804
+msgid "North Vietnam"
+msgstr "北ベトナム"
+
+#: classes/fields/pick.php:3781
+msgid "Midway Islands"
+msgstr "ミッドウェー諸島"
+
+#: classes/fields/pick.php:3749
+msgid "Johnston Island"
+msgstr "ジョンストン島"
+
+#: classes/fields/pick.php:3699
+msgid "East Germany"
+msgstr "東ドイツ"
+
+#: classes/fields/pick.php:3693
+msgid "Côte d’Ivoire"
+msgstr "コートジボワール"
+
+#: classes/fields/heading.php:65 classes/fields/link.php:84
+#: classes/fields/paragraph.php:71 classes/fields/text.php:67
+msgid "Allow HTML"
+msgstr "HTML を許可する"
+
+#: classes/fields/pick.php:731 components/Roles/Roles.php:94
+#: ui/admin/setup-add.php:419
+msgid "Users"
+msgstr "ユーザー"
+
+#: classes/fields/pick.php:3666
+msgid "British Virgin Islands"
+msgstr "英領ヴァージン諸島"
+
+#: classes/fields/pick.php:3696
+msgid "Dominica"
+msgstr "ドミニカ"
+
+#: classes/fields/pick.php:3713
+msgid "French Polynesia"
+msgstr "フランス領ポリネシア"
+
+#: classes/fields/pick.php:3733
+msgid "Heard Island and McDonald Islands"
+msgstr "ハード島とマクドナルド諸島"
+
+#: classes/fields/pick.php:3768
+msgid "Malawi"
+msgstr "マラウイ"
+
+#: classes/fields/pick.php:737
+msgid "User Roles"
+msgstr "ユーザー権限グループ"
+
+#: classes/fields/pick.php:3794
+msgid "Netherlands Antilles"
+msgstr "オランダ領アンティル"
+
+#: classes/fields/pick.php:3810
+msgid "Palau"
+msgstr "パラウ"
+
+#: classes/fields/pick.php:3777
+msgid "Mayotte"
+msgstr "マヨット"
+
+#: classes/fields/pick.php:3748
+msgid "Jersey"
+msgstr "ジャージー島"
+
+#: classes/fields/pick.php:3786
+msgid "Montserrat"
+msgstr "モントセラート"
+
+#: classes/fields/pick.php:3774
+msgid "Martinique"
+msgstr "マルティニーク"
+
+#: classes/fields/pick.php:3725
+msgid "Guadeloupe"
+msgstr "グアドループ"
+
+#: classes/fields/pick.php:3675
+msgid "Cape Verde"
+msgstr "カーボベルデ"
+
+#: classes/fields/pick.php:3657
+msgid "Bermuda"
+msgstr "バミューダ島"
+
+#: classes/fields/pick.php:3641
+msgid "Antarctica"
+msgstr "南極"
+
+#: classes/fields/pick.php:3640
+msgid "Anguilla"
+msgstr "アンギラ"
+
+#: classes/fields/pick.php:3644
+msgid "Armenia"
+msgstr "アルメニア"
+
+#: classes/fields/pick.php:3637
+msgid "American Samoa"
+msgstr "アメリカ領サモア"
+
+#: classes/fields/pick.php:3698
+msgid "Dronning Maud Land"
+msgstr "ドローニング・モード・ランド"
+
+#: classes/fields/pick.php:3674
+msgid "Canton and Enderbury Islands"
+msgstr "カントン島およびエンダーベリー島"
+
+#: classes/fields/pick.php:3664
+msgid "British Antarctic Territory"
+msgstr "イギリス領南極地域"
+
+#: classes/fields/pick.php:364 classes/fields/pick.php:2247
+#: components/Templates/includes/auto-template/Pods_Templates_Auto_Template_Settings.php:316
+#: src/Pods/Whatsit/Field.php:109
+msgid "-- Select One --"
+msgstr "-- ひとつ選択 --"
+
+#: classes/fields/pick.php:3735
+msgid "Hong Kong SAR China"
+msgstr "中華人民共和国香港特別行政区"
+
+#: classes/fields/pick.php:3715
+msgid "French Southern and Antarctic Territories"
+msgstr "フランス領南方・南極地域"
+
+#: classes/fields/pick.php:3765
+msgid "Macau SAR China"
+msgstr "中華人民共和国マカオ特別行政区"
+
+#: classes/fields/pick.php:3778
+msgid "Metropolitan France"
+msgstr "フランス・メトロポリテーヌ"
+
+#: classes/fields/pick.php:3789
+msgid "Myanmar [Burma]"
+msgstr "ミャンマー (ブルマ)"
+
+#: classes/fields/pick.php:3808
+msgid "Pacific Islands Trust Territory"
+msgstr "太平洋諸島信託統治領"
+
+#: classes/fields/pick.php:3813
+msgid "Panama Canal Zone"
+msgstr "パナマ運河地帯"
+
+#: classes/fields/pick.php:3816
+msgid "People's Democratic Republic of Yemen"
+msgstr "イエメン人民民主共和国"
+
+#: classes/fields/pick.php:3827
+msgid "Réunion"
+msgstr "レユニオン"
+
+#: classes/fields/pick.php:3828
+msgid "Saint Barthélemy"
+msgstr "サン・バルテルミー島"
+
+#: classes/fields/pick.php:3682
+msgid "Cocos [Keeling] Islands"
+msgstr "ココス (キーリング) 諸島"
+
+#: classes/fields/pick.php:838
+msgid "Calendar - Months of Year"
+msgstr "カレンダー - 月"
+
+#: classes/fields/pick.php:831
+msgid "Calendar - Days of Week"
+msgstr "カレンダー - 曜日"
+
+#: classes/fields/pick.php:770
+msgid "Navigation Menus"
+msgstr "ナビゲーションメニュー"
+
+#: classes/fields/pick.php:744
+msgid "User Capabilities"
+msgstr "ユーザー権限"
+
+#: classes/fields/pick.php:780
+msgid "Post Status"
+msgstr "投稿ステータス"
+
+#: classes/fields/pick.php:810
+msgid "Countries"
+msgstr "国"
+
+#: classes/fields/pick.php:3805
+msgid "Northern Mariana Islands"
+msgstr "北マリアナ諸島"
+
+#: classes/fields/pick.php:3811
+msgid "Palestinian Territories"
+msgstr "パレスチナ領"
+
+#: classes/fields/pick.php:3642
+msgid "Antigua and Barbuda"
+msgstr "アンティグア・バーブーダ"
+
+#: classes/fields/pick.php:3656
+msgid "Benin"
+msgstr "ベニン"
+
+#: classes/fields/pick.php:3703
+msgid "Equatorial Guinea"
+msgstr "赤道ギニア"
+
+#: classes/fields/pick.php:3712
+msgid "French Guiana"
+msgstr "フランス領ギアナ"
+
+#: classes/fields/pick.php:3714
+msgid "French Southern Territories"
+msgstr "フランス領南方・南極地域"
+
+#: classes/fields/pick.php:3685
+msgid "Congo - Brazzaville"
+msgstr "コンゴ (ブラザビル)"
+
+#: classes/fields/pick.php:3686
+msgid "Congo - Kinshasa"
+msgstr "コンゴ (キンシャサ)"
+
+#: classes/PodsAdmin.php:3717 classes/PodsAdmin.php:3754
+msgid "Category"
+msgstr "カテゴリー"
+
+#: classes/PodsAdmin.php:3749
+msgid "Migration"
+msgstr "移行"
+
+#: classes/PodsUI.php:766 src/Pods/Admin/Config/Pod.php:286
+msgid "Manage %s"
+msgstr "%s 一覧"
+
+#: classes/PodsUI.php:769 classes/PodsUI.php:781
+#: src/Pods/Admin/Config/Pod.php:230
+msgid "Duplicate %s"
+msgstr "%s を複製"
+
+#: classes/PodsUI.php:771 classes/PodsUI.php:784
+#: src/Pods/Admin/Config/Pod.php:302
+msgid "Reorder %s"
+msgstr "%s を並べ替え"
+
+#: classes/PodsUI.php:782
+msgid "Delete this %s"
+msgstr "この %s を削除する"
+
+#: classes/PodsUI.php:1439 classes/PodsUI.php:1513 classes/PodsUI.php:1826
+#: classes/PodsUI.php:2698 src/Pods/Admin/Config/Pod.php:486
+msgid "Back to %s"
+msgstr "%s に戻る"
+
+#: classes/PodsUI.php:1354 classes/PodsUI.php:1411 classes/PodsUI.php:1470
+#: classes/PodsUI.php:1562 classes/PodsUI.php:1591
+msgid "<strong>Error:</strong> You do not have access to this %s."
+msgstr "<strong>エラー</strong>  %s へのアクセス権限がありません"
+
+#: classes/fields/file.php:248
+msgid "Add Button Text"
+msgstr "追加ボタンの文言"
+
+#: classes/fields/file.php:253
+msgid "Modal Title"
+msgstr "ポップアップのタイトル"
+
+#: classes/fields/file.php:255
+msgid "Attach a file"
+msgstr "ファイルを添付"
+
+#: classes/fields/file.php:259
+msgid "Modal Add Button Text"
+msgstr "ポップアップ内の追加ボタンの文言"
+
+#: classes/PodsUI.php:1855
+msgid "<strong>Success!</strong> %s reordered successfully."
+msgstr "<strong>並べ替え完了</strong> %s の並べ替えが完了"
+
+#: classes/PodsUI.php:1875 components/Roles/ui/edit.php:16
+#: ui/admin/settings-settings.php:50
+msgid "saved"
+msgstr "保存"
+
+#: classes/PodsUI.php:3015
+msgid "Reset Filters"
+msgstr "検索条件をリセット"
+
+#: classes/PodsUI.php:3113
+msgid "Please use the search filter(s) above to display data"
+msgstr "データを表示するには検索フィルターを使用してください"
+
+#: classes/PodsAdmin.php:4387 classes/PodsUI.php:4567 includes/access.php:1873
+#: includes/access.php:1938 includes/access.php:1961
+#: src/Pods/Admin/Settings.php:208 src/Pods/Admin/Settings.php:235
+#: src/Pods/Admin/Settings.php:254 src/Pods/Admin/Settings.php:274
+#: src/Pods/Admin/Settings.php:297 src/Pods/Admin/Settings.php:316
+#: src/Pods/Admin/Settings.php:354
+msgid "Enable"
+msgstr "有効化"
+
+#: classes/PodsUI.php:4892
+msgid "Current page"
+msgstr "現在のページ"
+
+#: classes/PodsAdmin.php:3747 ui/admin/settings.php:27
+msgid "Tools"
+msgstr "ツール"
+
+#: classes/fields/boolean.php:44
+msgid "Checkbox"
+msgstr "チェックボックス"
+
+#: classes/fields/boolean.php:45 classes/fields/pick.php:183
+msgid "Radio Buttons"
+msgstr "ラジオボタン"
+
+#: classes/fields/boolean.php:53
+msgid "Yes Label"
+msgstr "Yes の表示"
+
+#: classes/fields/boolean.php:58
+msgid "No Label"
+msgstr "Noの表示"
+
+#: classes/fields/code.php:84 classes/fields/email.php:44
+#: classes/fields/paragraph.php:139 classes/fields/password.php:43
+#: classes/fields/phone.php:72 classes/fields/text.php:94
+#: classes/fields/website.php:84
+msgid "Maximum Length"
+msgstr "最大長"
+
+#: classes/fields/boolean.php:206 classes/fields/color.php:132
+#: classes/fields/oembed.php:212 classes/fields/password.php:129
+#: classes/fields/text.php:195 classes/PodsI18n.php:147
+msgid "This field is required."
+msgstr "必須入力フィールドです"
+
+#: classes/PodsInit.php:2061 src/Pods/Admin/Config/Pod.php:334
+msgid "Popular %s"
+msgstr "人気の %s"
+
+#: classes/PodsAdmin.php:2806
+msgid "Pod deleted successfully."
+msgstr "Pod が削除されました"
+
+#: classes/PodsInit.php:1975 components/Pages.php:547
+#: components/Templates/Templates.php:295
+msgid "%s published."
+msgstr "%s 公開されました"
+
+#: classes/PodsInit.php:1976 components/Pages.php:548
+#: components/Templates/Templates.php:296
+msgid "%s submitted."
+msgstr "%s  が送信されました"
+
+#: classes/PodsInit.php:1982 components/Pages.php:554
+#: components/Templates/Templates.php:302
+msgid "%s draft updated."
+msgstr "%s の下書きが更新されました"
+
+#: classes/PodsAdmin.php:3725 src/Pods/Admin/Config/Field.php:147
+msgid "Description"
+msgstr "説明"
+
+#: classes/PodsUI.php:3081
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: classes/fields/time.php:97 classes/fields/time.php:118
+msgid "Time Format"
+msgstr "時刻フォーマット"
+
+#: classes/PodsUI.php:3261
+msgid "Reset"
+msgstr "リセット"
+
+#: classes/PodsAdmin.php:1915 classes/PodsI18n.php:169 classes/PodsUI.php:757
+#: classes/PodsUI.php:760 classes/PodsUI.php:4460 includes/access.php:1916
+#: src/Pods/Admin/Config/Pod.php:248 src/Pods/Blocks/Types/View.php:167
+msgid "View"
+msgstr "表示"
+
+#: classes/PodsUI.php:3055 classes/PodsUI.php:4719
+msgid "Apply"
+msgstr "適用"
+
+#: classes/PodsUI.php:3039
+msgid "Bulk Actions"
+msgstr "一括操作"
+
+#: classes/fields/file.php:151
+msgid "Upload File"
+msgstr "ファイルをアップロード"
+
+#: classes/fields/pick.php:166
+msgid "Multiple Select"
+msgstr "複数選択"
+
+#: classes/PodsUI.php:4568 includes/access.php:1874 includes/access.php:1939
+#: includes/access.php:1962 includes/access.php:1984 includes/access.php:2011
+#: src/Pods/Admin/Settings.php:209 src/Pods/Admin/Settings.php:236
+#: src/Pods/Admin/Settings.php:255 src/Pods/Admin/Settings.php:275
+#: src/Pods/Admin/Settings.php:298 src/Pods/Admin/Settings.php:317
+#: src/Pods/Admin/Settings.php:355
+msgid "Disable"
+msgstr "無効化"
+
+#: classes/fields/currency.php:69 classes/fields/number.php:49
+msgid "Slider"
+msgstr "スライダー"
+
+#: classes/fields/file.php:88
+msgid "File Uploader"
+msgstr "ファイルアップローダー"
+
+#: classes/fields/file.php:81
+msgid "Multiple Files"
+msgstr "複数のファイル"
+
+#: classes/fields/datetime.php:128 classes/fields/time.php:68
+msgid "24 hour"
+msgstr "24時間"
+
+#: classes/fields/datetime.php:127 classes/fields/time.php:67
+msgid "12 hour"
+msgstr "12時間"
+
+#: classes/fields/file.php:213
+msgid "Max Number of Files"
+msgstr "ファイルの最大数"
+
+#: classes/fields/pick.php:220
+msgid "Checkboxes"
+msgstr "チェックボックス"
+
+#: classes/PodsUI.php:4887
+msgid "Go to the first page"
+msgstr "最初のページへ"
+
+#: classes/PodsUI.php:4921
+msgid "Go to the last page"
+msgstr "最後のページヘ"
+
+#: classes/PodsUI.php:4920
+msgid "Go to the next page"
+msgstr "次のページへ"
+
+#: classes/PodsInit.php:2016 classes/PodsUI.php:730
+#: src/Pods/Admin/Config/Pod.php:265 src/Pods/Admin/Config/Pod.php:288
+#: src/Pods/Admin/Config/Pod.php:304 src/Pods/Admin/Config/Pod.php:313
+#: src/Pods/Admin/Config/Pod.php:336 src/Pods/Admin/Config/Pod.php:461
+#: src/Pods/Admin/Config/Pod.php:470 src/Pods/Admin/Config/Pod.php:479
+#: src/Pods/Admin/Config/Pod.php:488
+msgid "Items"
+msgstr "商品"
+
+#: classes/PodsAdmin.php:4155
+msgid "Access denied"
+msgstr "アクセス拒否"
+
+#: classes/PodsUI.php:1558 classes/PodsUI.php:1698
+msgid "<strong>Error:</strong> %s not found."
+msgstr "<strong>エラー:</strong> %s が見つかりません。"
+
+#: classes/fields/file.php:75
+msgid "Upload Limit"
+msgstr "アップロード制限"
+
+#: classes/PodsInit.php:1963 components/Pages.php:535
+#: components/Templates/Templates.php:283
+msgid "%s saved."
+msgstr "保存: %s"
+
+#: classes/PodsUI.php:4888
+msgid "Go to the previous page"
+msgstr "前のページヘ"
+
+#: classes/fields/link.php:46 classes/fields/phone.php:44
+#: classes/fields/website.php:43
+msgid "Format"
+msgstr "フォーマット"
+
+#. translators: Publish box date format, see http://php.net/date
+#: classes/PodsInit.php:1968 classes/PodsInit.php:1980 components/Pages.php:540
+#: components/Pages.php:552 components/Templates/Templates.php:288
+#: components/Templates/Templates.php:300 ui/admin/view.php:45
+#: ui/forms/type/post.php:74
+msgid "M j, Y @ G:i"
+msgstr "Y年n月j日 @ G:i"
+
+#: classes/PodsInit.php:1958 components/Pages.php:530
+#: components/Templates/Templates.php:278
+msgid "Custom field deleted."
+msgstr "カスタムフィールドを削除しました。"
+
+#: classes/PodsInit.php:1957 components/Pages.php:529
+#: components/Templates/Templates.php:277
+msgid "Custom field updated."
+msgstr "カスタムフィールドを更新しました。"
+
+#: classes/PodsAdmin.php:3746
+msgid "Field Types"
+msgstr "フィールドタイプ"
+
+#. Translators: %s stands for the input value.
+#: classes/fields/number.php:318
+msgid "%s is not numeric"
+msgstr "%s は数値ではありません"
+
+#: classes/fields/currency.php:154 classes/fields/number.php:117
+msgid "Maximum Number"
+msgstr "最大値"
+
+#: classes/fields/currency.php:145 classes/fields/number.php:108
+msgid "Minimum Number"
+msgstr "最小値"
+
+#: classes/fields/currency.php:139 classes/fields/number.php:102
+msgid "Slider Increment (Step)"
+msgstr "スライダの増分 (ステップ)"
+
+#: classes/fields/currency.php:117 classes/fields/number.php:72
+msgid "Decimals"
+msgstr "小数点"
+
+#: classes/fields/currency.php:93
+msgid "None (ex. 100)"
+msgstr "なし (例: 100)"
+
+#: classes/fields/currency.php:90
+msgid "After (ex. 100$)"
+msgstr "後 (例: 100$)"
+
+#: classes/fields/currency.php:89
+msgid "Before (ex. $100)"
+msgstr "前 (例: $100)"
+
+#: classes/fields/currency.php:76
+msgid "Currency Sign"
+msgstr "通貨記号"
+
+#: classes/fields/color.php:138
+msgid "Invalid Hex Color value provided for this field."
+msgstr "無効な16進カラーコードが指定されました。"
+
+#: classes/fields/color.php:135
+msgid "Invalid value provided for this field."
+msgstr "このフィールドに無効な値が指定されました。"
+
+#: classes/fields/code.php:87 classes/fields/email.php:47
+#: classes/fields/paragraph.php:142 classes/fields/password.php:46
+#: classes/fields/phone.php:75 classes/fields/text.php:97
+#: classes/fields/website.php:87
+msgid "Set to -1 for no limit"
+msgstr "無制限は -1 と設定する"
+
+#: classes/fields/code.php:45 classes/fields/heading.php:61
+#: classes/fields/html.php:54 classes/fields/paragraph.php:47
+#: classes/fields/text.php:43 classes/fields/wysiwyg.php:84
+msgid "Output Options"
+msgstr "出力オプション"
+
+#: classes/fields/boolean.php:46 classes/fields/pick.php:182
+msgid "Drop Down"
+msgstr "ドロップダウン"
+
+#: classes/fields/file.php:219
+msgid "Restrict File Size"
+msgstr "ファイルサイズを制限する"
+
+#: classes/PodsUI.php:4544
+msgid "Delete this item"
+msgstr "この項目を削除する"
+
+#: classes/PodsInit.php:2017 classes/PodsUI.php:729
+#: src/Pods/Admin/Config/Pod.php:166 src/Pods/Admin/Config/Pod.php:175
+#: src/Pods/Admin/Config/Pod.php:183 src/Pods/Admin/Config/Pod.php:192
+#: src/Pods/Admin/Config/Pod.php:208 src/Pods/Admin/Config/Pod.php:216
+#: src/Pods/Admin/Config/Pod.php:232 src/Pods/Admin/Config/Pod.php:241
+#: src/Pods/Admin/Config/Pod.php:257 src/Pods/Admin/Config/Pod.php:345
+#: src/Pods/Admin/Config/Pod.php:354 src/Pods/Admin/Config/Pod.php:363
+#: src/Pods/Admin/Config/Pod.php:377 src/Pods/Admin/Config/Pod.php:393
+#: src/Pods/Admin/Config/Pod.php:402 src/Pods/Admin/Config/Pod.php:411
+#: src/Pods/Admin/Config/Pod.php:420 src/Pods/Admin/Config/Pod.php:565
+#: src/Pods/Admin/Config/Pod.php:574 src/Pods/Admin/Config/Pod.php:583
+#: src/Pods/Admin/Config/Pod.php:592 src/Pods/Admin/Config/Pod.php:601
+#: src/Pods/Admin/Config/Pod.php:617
+msgid "Item"
+msgstr "項目"
+
+#: classes/PodsUI.php:2079
+msgid "<strong>Deleted:</strong> %s have been deleted."
+msgstr "<strong>削除:</strong> %s は削除されました。"
+
+#: classes/PodsUI.php:2018 classes/PodsUI.php:2076
+msgid "<strong>Error:</strong> %s has not been deleted."
+msgstr "<strong>エラー:</strong> %s は削除されませんでした。"
+
+#: classes/PodsUI.php:2016
+msgid "<strong>Deleted:</strong> %s has been deleted."
+msgstr "<strong>削除:</strong> %s は削除されました。"
+
+#: classes/PodsUI.php:2002
+msgid "<strong>Error:</strong> Invalid Configuration - Missing \"id\" definition."
+msgstr "<strong>エラー:</strong> 無効な設定です - \"id\"が定義されていません。"
+
+#: classes/PodsUI.php:1857
+msgid "<strong>Error:</strong> %s has not been reordered."
+msgstr "<strong>エラー:</strong> %s の並び替えはされませんでした。"
+
+#: classes/PodsMigrate.php:839 classes/PodsMigrate.php:880
+msgid "There was an issue saving the export file in your uploads folder."
+msgstr "エクスポートファイルをアップロードフォルダに保存する際に問題が発生しました。"
+
+#: classes/PodsUI.php:4223 classes/PodsUI.php:4459
+msgid "View this item"
+msgstr "この項目を表示する"
+
+#: classes/PodsUI.php:3813
+msgid "<strong>Error:</strong> Invalid Configuration - Missing \"fields\" definition."
+msgstr "<strong>エラー:</strong> 無効な設定 - \"フィールド\"の定義がありません。"
+
+#: classes/PodsUI.php:3386
+msgid "Remove Filter"
+msgstr "フィルタを削除"
+
+#: classes/PodsUI.php:3300
+msgid "Add Filter"
+msgstr "フィルタを追加"
+
+#: classes/PodsUI.php:3292 classes/PodsUI.php:3293 classes/PodsUI.php:3300
+#: classes/PodsUI.php:3381 classes/PodsUI.php:3442
+msgid "Advanced Filters"
+msgstr "高度なフィルタ"
+
+#: classes/PodsUI.php:2618
+msgid "Invalid bulk request, please try again."
+msgstr "無効な一括処理リクエストです。もう一度試してください。"
+
+#: classes/fields/file.php:198
+msgid "Editable Title"
+msgstr "編集可能なタイトル"
+
+#: classes/fields/file.php:1158 classes/fields/pick.php:3268
+msgid "Invalid field"
+msgstr "無効なフィールド"
+
+#: classes/fields/pick.php:3224
+msgid "Invalid field request"
+msgstr "無効なフィールドリクエスト"
+
+#: classes/fields/file.php:136
+msgid "Allowed File Extensions"
+msgstr "使用可能なファイル拡張子"
+
+#: classes/fields/html.php:78 classes/fields/paragraph.php:84
+#: classes/fields/wysiwyg.php:115
+msgid "Enable oEmbed"
+msgstr "oEmbed を有効にする"
+
+#: classes/fields/html.php:82 classes/fields/paragraph.php:88
+#: classes/fields/wysiwyg.php:119
+msgid "Embed videos, images, tweets, and other content."
+msgstr "動画、画像、ツイート、その他のコンテンツを埋め込む。"
+
+#: classes/PodsUI.php:4203 classes/PodsUI.php:4487
+msgid "Edit this item"
+msgstr "この項目を編集"
+
+#: classes/PodsUI.php:4544
+msgid "You are about to permanently delete this item\\n Choose \\'Cancel\\' to stop, \\'OK\\' to delete."
+msgstr "このアイテムを完全に削除しますか? \\n \\'キャンセル\\'で戻る、\\'OK\\'で削除"
+
+#: classes/PodsUI.php:1877 components/Roles/ui/edit.php:19
+msgid "created"
+msgstr "作成しました: "
+
+#: classes/PodsUI.php:1976
+msgid "<strong>Error:</strong> %1\\$s has not been %2\\$s."
+msgstr "<strong>エラー:</strong> %1\\$s は %2\\$s ではありませんでした。"
+
+#: classes/fields/pick.php:184 classes/fields/pick.php:222
+msgid "Autocomplete"
+msgstr "自動補完"
+
+#: components/Markdown.php:70
+msgid "Allow Markdown Syntax"
+msgstr "マークダウン記法を許可"
+
+#: classes/fields/link.php:92 classes/fields/paragraph.php:132
+#: classes/fields/text.php:88 classes/fields/wysiwyg.php:163
+msgid "Allowed HTML Tags"
+msgstr "HTMLタグを許可"
+
+#: classes/fields/html.php:105 classes/fields/paragraph.php:111
+#: classes/fields/wysiwyg.php:142
+msgid "Enable wpautop"
+msgstr "wpautop を有効化する"
+
+#: classes/fields/html.php:100 classes/fields/paragraph.php:106
+#: classes/fields/wysiwyg.php:137
+msgid "Converts text into valid XHTML and Unicode"
+msgstr "テキストを有効な XHTML とユニコードに変換する"
+
+#: classes/fields/html.php:96 classes/fields/paragraph.php:102
+#: classes/fields/wysiwyg.php:133
+msgid "Enable convert_chars"
+msgstr "convert_chars を有効にする"
+
+#: classes/fields/file.php:126
+msgid "Any Type (no restriction)"
+msgstr "全てのタイプ (制限なし)"
+
+#: classes/fields/file.php:127
+msgid "Other (customize allowed extensions)"
+msgstr "その他 (有効な拡張子をカスタマイズする)"
+
+#: classes/fields/file.php:104
+msgid "Restrict File Types"
+msgstr "ファイルタイプを制限する"
+
+#: classes/fields/file.php:80
+msgid "Single File"
+msgstr "単一ファイル"
+
+#: classes/fields/datetime.php:119 classes/fields/time.php:60
+msgid "Time Format Type"
+msgstr "時刻の表示形式"
+
+#: classes/fields/currency.php:169 classes/fields/date.php:129
+#: classes/fields/datetime.php:212 classes/fields/email.php:50
+#: classes/fields/link.php:98 classes/fields/number.php:132
+#: classes/fields/phone.php:78 classes/fields/time.php:135
+#: classes/fields/website.php:90
+msgid "Enable HTML5 Input Field"
+msgstr "HTML5 の入力フィールドを有効にする"
+
+#: classes/fields/date.php:124 classes/fields/datetime.php:207
+#: classes/fields/time.php:130
+msgid "Allow empty value"
+msgstr "空の値を許可する"
+
+#: classes/PodsInit.php:2038
+msgid "No %s Found in Trash"
+msgstr "ゴミ箱に %s は見つかりません"
+
+#: classes/PodsInit.php:2037 src/Pods/Admin/Config/Pod.php:375
+msgid "No %s Found"
+msgstr "%s は見つかりません"
+
+#: classes/PodsUI.php:3080
+msgid "Update Order"
+msgstr "更新順序"
+
+#: classes/PodsInit.php:1962 components/Pages.php:534
+#: components/Templates/Templates.php:282
+msgid "%1$s published. <a href=\"%2$s\">%3$s</a>"
+msgstr "%1$s を公開しました。<a href=\"%2$s\">%3$s</a>"
+
+#: classes/PodsInit.php:1959 classes/PodsInit.php:1974 components/Pages.php:531
+#: components/Pages.php:546 components/Templates/Templates.php:279
+#: components/Templates/Templates.php:294 src/Pods/Admin/Config/Pod.php:599
+msgid "%s updated."
+msgstr "%s を更新しました。"
+
+#: classes/PodsInit.php:1956 components/Pages.php:528
+#: components/Templates/Templates.php:276
+msgid "%1$s updated. <a href=\"%2$s\">%3$s</a>"
+msgstr "%1$s を更新しました。<a href=\"%2$s\">%3$s</a>"
+
+#: classes/fields/paragraph.php:136 classes/fields/wysiwyg.php:166
+msgid "Format: strong em a ul ol li b i"
+msgstr "フォーマット: strong em a ul ol li b i"
+
+#: classes/fields/file.php:1114 classes/fields/file.php:1118
+#: classes/fields/file.php:1136 classes/fields/oembed.php:515
+#: classes/fields/pick.php:3220 classes/fields/pick.php:3246
+#: classes/PodsAdmin.php:4138 classes/PodsComponents.php:781
+#: components/Templates/includes/functions-pod_reference.php:13
+msgid "Unauthorized request"
+msgstr "不正なリクエストです"
+
+#: classes/PodsAdmin.php:3850 classes/PodsAdmin.php:3890
+msgid "Component disabled"
+msgstr "コンポーネントを無効化しました"
+
+#: classes/PodsAdmin.php:3848 classes/PodsAdmin.php:3888
+msgid "Component enabled"
+msgstr "コンポーネントを有効化しました"
+
+#: classes/PodsAdmin.php:2788 classes/PodsAdmin.php:2852
+#: classes/PodsAdmin.php:2927 classes/PodsAdmin.php:3003
+#: classes/PodsAdmin.php:3077 classes/PodsAdmin.php:3249
+#: classes/PodsAdmin.php:3348 classes/PodsAdmin.php:3441
+#: includes/general.php:1922 src/Pods/CLI/Commands/Tools.php:64
+#: src/Pods/CLI/Commands/Tools.php:135 src/Pods/CLI/Commands/Tools.php:202
+#: src/Pods/CLI/Commands/Tools.php:269 src/Pods/Pod_Manager.php:80
+#: ui/admin/settings-reset.php:41 ui/admin/settings-tools.php:47
+msgid "Pod not found."
+msgstr "Pod が見つかりません。"
+
+#: classes/fields/pick.php:165
+msgid "Single Select"
+msgstr "単独選択"
+
+#: classes/fields/pick.php:159
+msgid "Selection Type"
+msgstr "選択タイプ"
+
+#: classes/fields/phone.php:172
+msgid "Invalid phone number provided for the field %s."
+msgstr "無効な電話番号がフィールド %s に指定されました。"
+
+#: classes/fields/link.php:240 classes/fields/phone.php:170
+#: classes/fields/website.php:224
+msgid "The %s field is required."
+msgstr "フィールド %s は必須です。"
+
+#: classes/PodsUI.php:4892 classes/PodsUI.php:4908
+msgid "of"
+msgstr "/"
+
+#: classes/PodsInit.php:2071 src/Pods/Admin/Config/Pod.php:536
+msgid "Add or remove %s"
+msgstr "%sを追加または削除"
+
+#: classes/PodsInit.php:2070 src/Pods/Admin/Config/Pod.php:527
+msgid "Separate %s with commas"
+msgstr "%s が複数ある場合はコンマで区切る"
+
+#: classes/PodsInit.php:2031 classes/PodsInit.php:2065
+#: classes/PodsInit.php:2699 classes/PodsUI.php:768
+#: src/Pods/Admin/Config/Pod.php:206
+msgid "Edit %s"
+msgstr "%sを編集"
+
+#: classes/fields/file.php:249 classes/fields/file.php:261
+#: ui/fields/attachment.php:124
+msgid "Add File"
+msgstr "ファイルを追加"
+
+#: classes/PodsAdmin.php:283 classes/PodsAdmin.php:310
+#: classes/PodsAdmin.php:311 classes/PodsInit.php:2027
+#: classes/PodsInit.php:2028 classes/PodsInit.php:2068 classes/PodsUI.php:754
+#: classes/PodsUI.php:767 classes/PodsUI.php:778 classes/PodsUI.php:779
+msgid "Add New %s"
+msgstr "%sを新規追加"
+
+#: classes/fields/boolean.php:59 classes/fields/boolean.php:224
+#: classes/fields/boolean.php:247 classes/PodsAdmin.php:4685
+#: classes/PodsAdmin.php:4689 classes/PodsAdmin.php:4697
+#: classes/PodsAdmin.php:4701 classes/PodsAdmin.php:4705
+#: classes/PodsAdmin.php:4709 classes/PodsAdmin.php:4713
+#: classes/PodsAdmin.php:4717 classes/PodsAdmin.php:4721
+#: classes/PodsAdmin.php:4725 classes/PodsAdmin.php:4729
+#: classes/PodsAdmin.php:4741 classes/PodsAdmin.php:4749
+#: classes/PodsAdmin.php:4753 classes/PodsAdmin.php:4757
+#: classes/PodsAdmin.php:4765 classes/PodsAdmin.php:4769
+#: classes/PodsAdmin.php:4773 classes/PodsAdmin.php:4777
+#: classes/PodsAdmin.php:4781 classes/PodsAdmin.php:4785
+#: classes/PodsAdmin.php:4838 classes/PodsUI.php:2930 classes/PodsUI.php:3368
+#: classes/PodsUI.php:3625 src/Pods/Whatsit/Block_Field.php:299
+msgid "No"
+msgstr "いいえ"
+
+#: classes/fields/boolean.php:54 classes/fields/boolean.php:223
+#: classes/fields/boolean.php:246 classes/PodsAdmin.php:4685
+#: classes/PodsAdmin.php:4689 classes/PodsAdmin.php:4697
+#: classes/PodsAdmin.php:4701 classes/PodsAdmin.php:4705
+#: classes/PodsAdmin.php:4709 classes/PodsAdmin.php:4713
+#: classes/PodsAdmin.php:4717 classes/PodsAdmin.php:4721
+#: classes/PodsAdmin.php:4725 classes/PodsAdmin.php:4729
+#: classes/PodsAdmin.php:4741 classes/PodsAdmin.php:4749
+#: classes/PodsAdmin.php:4753 classes/PodsAdmin.php:4757
+#: classes/PodsAdmin.php:4765 classes/PodsAdmin.php:4769
+#: classes/PodsAdmin.php:4773 classes/PodsAdmin.php:4777
+#: classes/PodsAdmin.php:4781 classes/PodsAdmin.php:4785
+#: classes/PodsAdmin.php:4838 classes/PodsUI.php:2929 classes/PodsUI.php:3367
+#: classes/PodsUI.php:3624 src/Pods/Whatsit/Block_Field.php:295
+msgid "Yes"
+msgstr "はい"
+
+#: classes/PodsInit.php:2035 classes/PodsInit.php:2062
+#: src/Pods/Admin/Config/Pod.php:311
+msgid "All %s"
+msgstr "%s一覧"
+
+#: classes/fields/color.php:45 classes/fields/color.php:100
+#: classes/PodsUI.php:3526 classes/PodsUI.php:3585 classes/PodsUI.php:3634
+#: classes/PodsUI.php:3673 ui/fields/color.php:19
+msgid "Clear"
+msgstr "クリア"
+
+#: classes/fields/date.php:90
+msgid "Date Format"
+msgstr "日付形式"
+
+#: classes/PodsUI.php:4515
+msgid "Duplicate this item"
+msgstr "この項目を複製"
+
+#: classes/fields/file.php:152
+msgid "Media Library"
+msgstr "メディアライブラリ"
+
+#: classes/PodsInit.php:2039 classes/PodsInit.php:2063
+#: src/Pods/Admin/Config/Pod.php:343 src/Pods/Admin/Config/Pod.php:352
+msgid "Parent %s"
+msgstr "%sの親"
+
+#. Translators: %s stands for a name/identifier.
+#: classes/PodsI18n.php:176 classes/PodsInit.php:2036 classes/PodsInit.php:2060
+#: classes/PodsUI.php:772 src/Pods/Admin/Config/Pod.php:326
+msgid "Search %s"
+msgstr "%sを検索"
+
+#: classes/PodsUI.php:3705
+msgid "Search Text"
+msgstr "検索キーワード"
+
+#: classes/PodsUI.php:4685 classes/PodsUI.php:4705
+msgid "Show on screen"
+msgstr "画面に表示"
+
+#: classes/PodsInit.php:2067 classes/PodsUI.php:780
+#: src/Pods/Admin/Config/Pod.php:214
+msgid "Update %s"
+msgstr "%sを更新"
+
+#: classes/PodsAdmin.php:3621
+msgid "by %s"
+msgstr "投稿者: %s"
+
+#: classes/PodsUI.php:3768
+msgid "No %s found"
+msgstr "%s が見つかりませんでした。"
+
+#. translators: %s: The singular item label.
+#: classes/PodsInit.php:2032 classes/PodsInit.php:2033
+#: classes/PodsInit.php:2034 classes/PodsInit.php:2066 classes/PodsUI.php:770
+#: classes/PodsUI.php:783 src/Pods/Admin/Config/Pod.php:255
+#: src/Pods/Admin/Config/Pod.php:263 ui/admin/view.php:34 ui/forms/form.php:130
+#: ui/forms/type/post.php:63
+msgid "View %s"
+msgstr "%s を表示"
+
+#: classes/PodsInit.php:2029 src/Pods/Admin/Config/Pod.php:181
+msgid "New %s"
+msgstr "新規%s"
+
+#: classes/PodsAdmin.php:3748
+msgid "Integration"
+msgstr "連携"
+
+#: classes/PodsInit.php:2040 src/Pods/Admin/Config/Pod.php:361
+msgid "Parent %s:"
+msgstr "親%s:"
+
+#: classes/PodsAPI.php:708
+msgid "Setting data is required but is either invalid or empty"
+msgstr "設定データがないか、正しくありません"
+
+#: classes/PodsAPI.php:6522
+msgid "Pod not allowed to be duplicated"
+msgstr "Podの複製は許可されていません"
+
+#: ui/admin/setup-add.php:201
+msgid "Custom Settings Page"
+msgstr "カスタム設定ページ"
+
+#: src/Pods/Admin/Config/Pod.php:1609
+msgid "Search Filters"
+msgstr "検索フィルター"
+
+#: src/Pods/Admin/Config/Pod.php:821
+msgid "Exclude from Search"
+msgstr "検索対象としない"
+
+#: classes/PodsAdmin.php:1340 classes/PodsUI.php:756 classes/PodsUI.php:4516
+#: src/Pods/Admin/Config/Pod.php:223 src/Pods/Admin/Config/Pod.php:1585
+msgid "Duplicate"
+msgstr "複製"
+
+#: classes/PodsI18n.php:161 classes/PodsUI.php:758
+#: src/Pods/Admin/Config/Pod.php:295 src/Pods/Admin/Config/Pod.php:1587
+msgid "Reorder"
+msgstr "並べ替え"
+
+#: classes/Pods.php:3544 classes/PodsI18n.php:173 classes/PodsUI.php:759
+#: classes/PodsUI.php:2993 classes/PodsUI.php:3268
+#: src/Pods/Admin/Config/Pod.php:319
+msgid "Search"
+msgstr "検索"
+
+#: classes/Pods.php:4125
+msgid "Form submitted successfully"
+msgstr "フォームの送信が完了しました"
+
+#: classes/PodsAPI.php:9620
+msgid "%s is empty"
+msgstr "%s が空欄です"
+
+#: classes/fields/email.php:143 classes/PodsAPI.php:9637
+msgid "%s is required"
+msgstr "%s は必須項目です"
+
+#: classes/PodsAPI.php:9668
+msgid "%s needs to be unique"
+msgstr "%s はユニークでなければいけません"
+
+#: classes/PodsAdmin.php:281 classes/PodsAdmin.php:355 classes/PodsI18n.php:171
+#: classes/PodsInit.php:2030 classes/PodsUI.php:755 classes/PodsUI.php:4488
+#: src/Pods/Admin/Config/Pod.php:199 src/Pods/Admin/Config/Pod.php:1584
+msgid "Edit"
+msgstr "編集"
+
+#: classes/PodsAdmin.php:351 classes/PodsAdmin.php:377 classes/PodsUI.php:753
+#: components/Roles/ui/edit.php:38 src/Pods/Admin/Config/Pod.php:279
+#: ui/admin/view.php:21 ui/forms/type/post.php:50
+msgid "Manage"
+msgstr "一覧"
+
+#: classes/PodsAdmin.php:538
+msgid "Edit Pods"
+msgstr "Pods を編集"
+
+#: classes/PodsAdmin.php:562 classes/PodsAdmin.php:583
+#: ui/admin/components-admin.php:16 ui/admin/settings-settings.php:97
+#: ui/admin/settings-settings.php:101 ui/admin/settings.php:26
+#: ui/admin/upgrade/upgrade_2_0_0.php:208
+msgid "Settings"
+msgstr "設定"
+
+#: classes/PodsAdmin.php:568 classes/PodsAdmin.php:589
+msgid "Help"
+msgstr "ヘルプ"
+
+#: classes/Pods.php:4477 src/Pods/Admin/Config/Pod.php:1637
+#: src/Pods/Tools/Repair.php:159 src/Pods/Tools/Repair.php:328
+#: src/Pods/Tools/Repair.php:404 src/Pods/Tools/Repair.php:603
+#: src/Pods/Tools/Repair.php:711 src/Pods/Tools/Repair.php:825
+#: src/Pods/Tools/Repair.php:895 src/Pods/Tools/Repair.php:1041
+msgid "ID"
+msgstr "ID"
+
+#: classes/Pods.php:4585 classes/PodsAdmin.php:1346 classes/PodsUI.php:4544
+#: src/Pods/Admin/Config/Pod.php:1586 ui/admin/view.php:85
+#: ui/forms/type/post.php:134
+msgid "Delete"
+msgstr "削除"
+
+#: classes/fields/pick.php:621
+msgid "Advanced Content Types"
+msgstr "拡張コンテンツタイプ"
+
+#: classes/PodsAdmin.php:953 classes/PodsAdmin.php:1505
+#: classes/PodsAdmin.php:3709 classes/PodsUI.php:797
+#: components/Roles/Roles.php:91 components/Roles/ui/add.php:49
+#: src/Pods/Admin/Config/Field.php:136 src/Pods/Admin/Config/Group.php:99
+#: src/Pods/Admin/Config/Pod.php:1643 src/Pods/Tools/Repair.php:326
+#: src/Pods/Tools/Repair.php:400 src/Pods/Tools/Repair.php:823
+#: src/Pods/Tools/Repair.php:893 src/Pods/Tools/Repair.php:1039
+msgid "Name"
+msgstr "名前"
+
+#: classes/Pods.php:4088 classes/PodsAdmin.php:797 classes/PodsForm.php:399
+#: ui/admin/components-admin.php:113
+msgid "Save Changes"
+msgstr "変更を保存"
+
+#: src/Pods/Admin/Config/Pod.php:55
+msgid "Labels"
+msgstr "ラベル"
+
+#: classes/PodsAdmin.php:1457 classes/PodsAdmin.php:1687
+#: classes/PodsAdmin.php:2872 includes/access.php:1570
+#: src/Pods/Admin/Config/Pod.php:791 src/Pods/Admin/Config/Pod.php:810
+#: src/Pods/Admin/Config/Pod.php:1255 src/Pods/Admin/Config/Pod.php:1275
+msgid "Public"
+msgstr "公開"
+
+#: classes/PodsAdmin.php:578 ui/admin/upgrade/upgrade_2_1_0.php:26
+msgid "Upgrade"
+msgstr "アップグレード"
+
+#: src/Pods/Admin/Config/Pod.php:896 src/Pods/Admin/Config/Pod.php:1311
+msgid "Rewrite"
+msgstr "リライト"
+
+#: src/Pods/Admin/Config/Pod.php:708
+msgid "Menu Icon"
+msgstr "メニューアイコン"
+
+#: src/Pods/Admin/Config/Field.php:499 src/Pods/Admin/Config/Field.php:508
+#: src/Pods/Admin/Config/Group.php:92 src/Pods/Admin/Config/Group.php:100
+#: src/Pods/Admin/Config/Group.php:168 src/Pods/Admin/Config/Pod.php:143
+#: src/Pods/Admin/Config/Pod.php:150 src/Pods/Admin/Config/Pod.php:157
+#: src/Pods/Admin/Config/Pod.php:184 src/Pods/Admin/Config/Pod.php:193
+#: src/Pods/Admin/Config/Pod.php:200 src/Pods/Admin/Config/Pod.php:209
+#: src/Pods/Admin/Config/Pod.php:217 src/Pods/Admin/Config/Pod.php:224
+#: src/Pods/Admin/Config/Pod.php:233 src/Pods/Admin/Config/Pod.php:242
+#: src/Pods/Admin/Config/Pod.php:249 src/Pods/Admin/Config/Pod.php:258
+#: src/Pods/Admin/Config/Pod.php:266 src/Pods/Admin/Config/Pod.php:273
+#: src/Pods/Admin/Config/Pod.php:280 src/Pods/Admin/Config/Pod.php:289
+#: src/Pods/Admin/Config/Pod.php:296 src/Pods/Admin/Config/Pod.php:305
+#: src/Pods/Admin/Config/Pod.php:314 src/Pods/Admin/Config/Pod.php:320
+#: src/Pods/Admin/Config/Pod.php:329 src/Pods/Admin/Config/Pod.php:337
+#: src/Pods/Admin/Config/Pod.php:346 src/Pods/Admin/Config/Pod.php:355
+#: src/Pods/Admin/Config/Pod.php:364 src/Pods/Admin/Config/Pod.php:370
+#: src/Pods/Admin/Config/Pod.php:378 src/Pods/Admin/Config/Pod.php:385
+#: src/Pods/Admin/Config/Pod.php:394 src/Pods/Admin/Config/Pod.php:403
+#: src/Pods/Admin/Config/Pod.php:412 src/Pods/Admin/Config/Pod.php:421
+#: src/Pods/Admin/Config/Pod.php:428 src/Pods/Admin/Config/Pod.php:436
+#: src/Pods/Admin/Config/Pod.php:444 src/Pods/Admin/Config/Pod.php:452
+#: src/Pods/Admin/Config/Pod.php:462 src/Pods/Admin/Config/Pod.php:471
+#: src/Pods/Admin/Config/Pod.php:480 src/Pods/Admin/Config/Pod.php:489
+#: src/Pods/Admin/Config/Pod.php:496 src/Pods/Admin/Config/Pod.php:504
+#: src/Pods/Admin/Config/Pod.php:512 src/Pods/Admin/Config/Pod.php:520
+#: src/Pods/Admin/Config/Pod.php:530 src/Pods/Admin/Config/Pod.php:539
+#: src/Pods/Admin/Config/Pod.php:548 src/Pods/Admin/Config/Pod.php:557
+#: src/Pods/Admin/Config/Pod.php:566 src/Pods/Admin/Config/Pod.php:575
+#: src/Pods/Admin/Config/Pod.php:584 src/Pods/Admin/Config/Pod.php:593
+#: src/Pods/Admin/Config/Pod.php:602 src/Pods/Admin/Config/Pod.php:609
+#: src/Pods/Admin/Config/Pod.php:618 src/Pods/Admin/Config/Pod.php:646
+#: src/Pods/Admin/Config/Pod.php:653 src/Pods/Admin/Config/Pod.php:686
+#: src/Pods/Admin/Config/Pod.php:692 src/Pods/Admin/Config/Pod.php:716
+#: src/Pods/Admin/Config/Pod.php:723 src/Pods/Admin/Config/Pod.php:822
+#: src/Pods/Admin/Config/Pod.php:843 src/Pods/Admin/Config/Pod.php:921
+#: src/Pods/Admin/Config/Pod.php:929 src/Pods/Admin/Config/Pod.php:944
+#: src/Pods/Admin/Config/Pod.php:1126 src/Pods/Admin/Config/Pod.php:1133
+#: src/Pods/Admin/Config/Pod.php:1151 src/Pods/Admin/Config/Pod.php:1174
+#: src/Pods/Admin/Config/Pod.php:1181 src/Pods/Admin/Config/Pod.php:1188
+#: src/Pods/Admin/Config/Pod.php:1312 src/Pods/Admin/Config/Pod.php:1320
+#: src/Pods/Admin/Config/Pod.php:1336 src/Pods/Admin/Config/Pod.php:1364
+#: src/Pods/Admin/Config/Pod.php:1371 src/Pods/Admin/Config/Pod.php:1378
+#: src/Pods/Admin/Config/Pod.php:1385 src/Pods/Admin/Config/Pod.php:1448
+#: src/Pods/Admin/Config/Pod.php:1461 src/Pods/Admin/Config/Pod.php:1475
+#: src/Pods/Admin/Config/Pod.php:1518 src/Pods/Admin/Config/Pod.php:1530
+#: src/Pods/Admin/Config/Pod.php:1538 src/Pods/Admin/Config/Pod.php:1548
+#: src/Pods/Admin/Config/Pod.php:1579 src/Pods/Admin/Config/Pod.php:1602
+#: src/Pods/Admin/Config/Pod.php:1610 ui/fields/_label.php:15
+msgid "help"
+msgstr "ヘルプ"
+
+#: classes/PodsAdmin.php:956 classes/PodsAdmin.php:1384
+#: classes/PodsAdmin.php:1508 classes/PodsAdmin.php:1922
+#: src/Pods/Admin/Config/Pod.php:1650 src/Pods/Tools/Repair.php:402
+msgid "Type"
+msgstr "タイプ"
+
+#: src/Pods/Admin/Config/Pod.php:677 src/Pods/Admin/Config/Pod.php:1116
+#: src/Pods/Admin/Config/Pod.php:1529
+msgid "Show Admin Menu in Dashboard"
+msgstr "ダッシュボードに管理者メニューを表示"
+
+#: src/Pods/Admin/Config/Pod.php:652 src/Pods/Admin/Config/Pod.php:691
+#: src/Pods/Admin/Config/Pod.php:1125
+msgid "Menu Name"
+msgstr "メニュー名"
+
+#: ui/admin/setup-add.php:274
+msgid "Add to Settings menu"
+msgstr "設定メニューに追加"
+
+#: src/Pods/Admin/Config/Pod.php:1166 src/Pods/Admin/Config/Pod.php:1490
+#: src/Pods/Admin/Config/Pod.php:1563
+msgid "Menu Icon URL"
+msgstr "メニューアイコンの URL"
+
+#: src/Pods/Admin/Config/Pod.php:1180
+msgid "Allow in Tag Cloud Widget"
+msgstr "タグクラウドウィジェットを許可する"
+
+#: src/Pods/Admin/Config/Pod.php:1570
+msgid "Header Icon"
+msgstr "ヘッダーアイコン"
+
+#: classes/Pods.php:3395
+msgid "&lsaquo; Previous"
+msgstr "&lsaquo; 前へ"
+
+#: classes/PodsAdmin.php:277 classes/PodsAdmin.php:1382
+#: classes/PodsAdmin.php:1913 classes/PodsAdmin.php:3744
+msgid "All"
+msgstr "すべて"
+
+#: classes/Pods.php:3396
+msgid "Next &rsaquo;"
+msgstr "次へ &rsaquo;"
+
+#: classes/PodsAdmin.php:950 classes/PodsAdmin.php:1502
+#: components/Roles/Roles.php:90 components/Roles/ui/add.php:40
+#: src/Pods/Admin/Config/Field.php:128 src/Pods/Admin/Config/Group.php:91
+#: src/Pods/Admin/Config/Pod.php:142
+msgid "Label"
+msgstr "ラベル"
+
+#: classes/fields/pick.php:295 classes/fields/pick.php:1041
+#: classes/PodsAdmin.php:357 classes/PodsAdmin.php:376
+#: classes/PodsAdmin.php:544 classes/PodsField.php:595 classes/PodsI18n.php:151
+#: src/Pods/Admin/Config/Field.php:258 src/Pods/Admin/Config/Pod.php:1583
+msgid "Add New"
+msgstr "新規追加"
+
+#: classes/Pods.php:3397
+msgid "Last &raquo;"
+msgstr "最後 &raquo;"
+
+#: classes/Pods.php:3394
+msgid "&laquo; First"
+msgstr "&laquo; 最初"
+
+#: classes/Pods.php:4578 src/Pods/Admin/Config/Pod.php:1588
+msgid "Export"
+msgstr "エクスポート"
+
+#: classes/PodsInit.php:909
+#: components/Builder/modules/field/PodsBuilderModuleField.php:85
+#: components/Builder/modules/form/PodsBuilderModuleForm.php:87
+#: components/Builder/modules/list/PodsBuilderModuleList.php:90
+#: components/Builder/modules/single/PodsBuilderModuleSingle.php:86
+#: src/Pods/Whatsit/Store.php:105 ui/admin/settings-reset.php:140
+#: ui/admin/settings-tools.php:127 ui/admin/widgets/field.php:32
+#: ui/admin/widgets/form.php:32 ui/admin/widgets/list.php:34
+#: ui/admin/widgets/single.php:34
+msgid "Pod"
+msgstr "Pod"
+
+#: classes/PodsInit.php:908
+#: src/Pods/Integrations/Query_Monitor/Outputters/Constants.php:27
+#: ui/admin/upgrade/upgrade_2_0_0.php:73 ui/admin/upgrade/upgrade_2_0_0.php:181
+msgid "Pods"
+msgstr "Pods"
+
+#: classes/PodsAdmin.php:550 classes/PodsAdmin.php:3704
+msgid "Components"
+msgstr "コンポーネント"
+
+#: src/Pods/Admin/Config/Pod.php:698 src/Pods/Admin/Config/Pod.php:1156
+#: src/Pods/Admin/Config/Pod.php:1480 src/Pods/Admin/Config/Pod.php:1553
+msgid "Menu Position"
+msgstr "メニューの位置"
+
+#: classes/PodsAPI.php:444
+msgid "User data is required but is either invalid or empty"
+msgstr "ユーザーデータが必要ですが、無効か空白です"
+
+#: classes/PodsAPI.php:531
+msgid "Comment data is required but is either invalid or empty"
+msgstr "コメントデータが必要ですが、無効か空白です"
+
+#: classes/PodsAPI.php:938 classes/PodsAPI.php:949
+msgid "Open"
+msgstr "開く"
+
+#: classes/PodsAPI.php:2281
+msgid "Cannot save Pod"
+msgstr "Pod を保存できません"
+
+#: classes/PodsAPI.php:2083
+msgid "Pod name cannot be empty"
+msgstr "Pod の名称が空白です"
+
+#: classes/PodsAPI.php:1490
+msgid "Please choose whether to Create or Extend a Content Type"
+msgstr "コンテンツタイプを新規作成する、または拡張するかを選択してください"
+
+#: classes/PodsAPI.php:1644
+msgid "Taxonomy %s already exists, try extending it instead"
+msgstr "タクソノミー「%s」は既に存在します。代わりに拡張してください"
+
+#: classes/PodsAPI.php:1635
+msgid "Post Type %s already exists, try extending it instead"
+msgstr "投稿タイプ「%s」は既に存在します。代わりに拡張してください"
+
+#: classes/PodsAPI.php:2721
+msgid "Cannot update Database Table for Pod"
+msgstr "Pod 用のデータベーステーブルを更新できません"
+
+#: classes/PodsAPI.php:1864
+msgid "Pod using %s already exists, you can not reuse an object across multiple pods"
+msgstr "%s を使用する Pod は既に存在します。複数の Pods でオブジェクトを再利用することはできません"
+
+#: classes/PodsAPI.php:3391
+msgid "Field %s already exists"
+msgstr "フィールド「%s」は既に存在します"
+
+#: classes/PodsAPI.php:2516
+msgid "Cannot save the %s field"
+msgstr "フィールド「%s」を保存できません"
+
+#: classes/PodsAPI.php:3602
+msgid "This pod already has an internal WordPress permalink field"
+msgstr "この Pod はすでに WordPress の内部的なパーマリンクフィールドを持っています"
+
+#: src/Pods/Admin/Config/Pod.php:864
+msgid "Enable Archive Page"
+msgstr "アーカイブページを有効にする"
+
+#: classes/PodsAdmin.php:1299 src/Pods/Tools/Reset.php:249
+msgid "field"
+msgid_plural "fields"
+msgstr[0] "フィールド"
+
+#: classes/PodsAdmin.php:964 ui/admin/setup-add.php:368
+#: ui/admin/setup-add.php:538
+msgid "Storage Type"
+msgstr "ストレージのタイプ"
+
+#: classes/PodsAPI.php:2714
+msgid "Cannot add Database Table for Pod"
+msgstr "Pod 用のデータベーステーブルを追加できません"
+
+#: classes/PodsAPI.php:3572 classes/PodsAPI.php:3576 classes/PodsAPI.php:3655
+#: classes/PodsAPI.php:3669 classes/PodsAPI.php:3673 classes/PodsAPI.php:4471
+msgid "%s is reserved for internal Pods usage, please try a different name"
+msgstr "「%s」は Pods 内部で使用するためにリザーブされています。別な名称をお試しください。"
+
+#: src/Pods/Admin/Config/Pod.php:59
+msgid "Admin UI"
+msgstr "管理 UI"
+
+#: classes/PodsAPI.php:2073
+msgid "Taxonomy %1$s already exists, you cannot rename %2$s to that"
+msgstr "タクソノミー「%1$s」は既に存在しているので %2$s に改名できません"
+
+#: classes/PodsAPI.php:3211 classes/PodsAPI.php:4246
+msgid "Pod ID or name is required"
+msgstr "Pod ID 、または名称は必須です"
+
+#: classes/PodsAPI.php:1866
+msgid "Pod %s already exists"
+msgstr "Pod 「%s」は既に存在しています"
+
+#: classes/PodsAPI.php:2067
+msgid "Post Type %1$s already exists, you cannot rename %2$s to that"
+msgstr "投稿タイプ「%1$s 」は既に存在しているので「%2$s」に名称変更できません"
+
+#: classes/PodsAPI.php:1843
+msgid "Pod %1$s already exists, you cannot rename %2$s to that"
+msgstr "Pod「%1$s 」は既に存在しているので「%2$s」に名称変更できません"
+
+#: classes/PodsAPI.php:1753 classes/PodsAPI.php:3229 classes/PodsAPI.php:4260
+#: classes/PodsAPI.php:4886 classes/PodsAPI.php:6516 classes/PodsAPI.php:6871
+#: classes/PodsAPI.php:7316 classes/PodsAPI.php:7453 classes/PodsAPI.php:7646
+#: classes/PodsAPI.php:7981 classes/PodsAPI.php:8461 classes/PodsAPI.php:9443
+#: classes/PodsAPI.php:11072
+msgid "Pod not found"
+msgstr "Pod が見つかりません"
+
+#: classes/PodsAPI.php:3620
+msgid "This pod already has a permalink field"
+msgstr "この Pod はすでにパーマリンクフィールドを持っています"
+
+#: classes/PodsAPI.php:3657 classes/PodsAPI.php:3685 classes/PodsAPI.php:4473
+msgid "%s is not editable"
+msgstr "%s は編集できません"
+
+#: src/Pods/Admin/Config/Field.php:409
+msgid "Hide field from UI"
+msgstr "UI でフィールドを非表示にする"
+
+#: src/Pods/Admin/Config/Pod.php:835 src/Pods/Admin/Config/Pod.php:1349
+msgid "Custom Capability"
+msgstr "カスタム権限"
+
+#: src/Pods/Admin/Config/Pod.php:842 src/Pods/Admin/Config/Pod.php:1356
+msgid "Custom User Capability"
+msgstr "カスタムユーザー権限"
+
+#: src/Pods/Admin/Config/Pod.php:828 src/Pods/Admin/Config/Pod.php:1343
+msgid "User Capability"
+msgstr "ユーザー権限"
+
+#: src/Pods/Admin/Config/Pod.php:715 src/Pods/Admin/Config/Pod.php:1173
+msgid "Show in Navigation Menus"
+msgstr "ナビゲーションメニューに表示"
+
+#: src/Pods/Admin/Config/Pod.php:722
+msgid "Show in Admin Bar \"New\" Menu"
+msgstr "管理バーの\"新規\"メニューに表示"
+
+#: classes/PodsAPI.php:939 classes/PodsAPI.php:950
+msgid "Closed"
+msgstr "クローズ"
+
+#: src/Pods/Admin/Config/Pod.php:1132 src/Pods/Admin/Config/Pod.php:1460
+#: ui/admin/setup-add.php:271
+msgid "Menu Location"
+msgstr "メニューの位置"
+
+#: src/Pods/Admin/Config/Field.php:305
+msgid "Visual"
+msgstr "ビジュアル"
+
+#: classes/PodsAdmin.php:3750 src/Pods/Admin/Config/Field.php:52
+#: src/Pods/Admin/Config/Group.php:24 src/Pods/Admin/Config/Group.php:209
+#: ui/admin/setup-add.php:306 ui/admin/setup-add.php:532
+msgid "Advanced"
+msgstr "上級者向け"
+
+#: src/Pods/Admin/Config/Pod.php:67
+msgid "Advanced Options"
+msgstr "上級者向け設定"
+
+#: src/Pods/Admin/Config/Field.php:325
+msgid "Default Value"
+msgstr "初期値"
+
+#: src/Pods/Admin/Config/Field.php:369 src/Pods/Admin/Config/Group.php:125
+msgid "Visibility"
+msgstr "表示状態"
